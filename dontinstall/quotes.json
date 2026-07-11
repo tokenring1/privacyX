@@ -1,0 +1,2762 @@
+[
+  {
+    "id": 1,
+    "mode": "social_trap",
+    "author": "Mevlana",
+    "text": {
+      "tr": "Başkasının kusurunu görmek yerine kendi kusurunu gör.",
+      "en": "Instead of seeing the faults of others, see your own faults.",
+      "de": "Anstatt die Fehler anderer zu sehen, sieh deine eigenen Fehler.",
+      "fr": "Au lieu de voir les défauts des autres, vois tes propres défauts.",
+      "ar": "بدلاً من رؤية عيوب الآخرين، انظر إلى عيوبك أنت.",
+      "ru": "Вместо того чтобы видеть чужие недостатки, смотри на свои.",
+      "es": "En lugar de ver los defectos de los demás, ve tus propios defectos."
+    },
+    "modernComment": {
+      "tr": "Başkasının postunu eleştirmek kolaydır. Kendine bakmak zordur.",
+      "en": "It's easy to criticize someone else's post. Looking at yourself is hard.",
+      "de": "Es ist leicht, die Beiträge anderer zu kritisieren. Sich selbst anzuschauen ist schwer.",
+      "fr": "C'est facile de critiquer la publication de quelqu'un. Se regarder soi-même est difficile.",
+      "ar": "من السهل انتقاد منشور شخص آخر. النظر إلى نفسك أمر صعب.",
+      "ru": "Легко критиковать чужой пост. Смотреть на себя — сложно.",
+      "es": "Es fácil criticar la publicación de alguien. Mirarte a ti mismo es difícil."
+    }
+  },
+  {
+    "id": 2,
+    "mode": "social_trap",
+    "author": "İbn Haldun",
+    "text": {
+      "tr": "Nefis, bir şeyi alışkanlık edinince, artık o şey onun tabiatından olur.",
+      "en": "When the soul takes on a habit, that habit becomes part of its nature.",
+      "de": "Wenn die Seele sich an etwas gewöhnt, wird diese Gewohnheit Teil ihrer Natur.",
+      "fr": "Quand l'âme s'habitue à une chose, cette habitude devient partie de sa nature.",
+      "ar": "إذا اعتادت النفسُ أمرًا، صار ذلك الأمرُ من طبيعتها.",
+      "ru": "Когда душа привыкает к чему-либо, эта привычка становится частью её природы.",
+      "es": "Cuando el alma se acostumbra a algo, ese hábito se convierte en parte de su naturaleza."
+    },
+    "modernComment": {
+      "tr": "Elini telefona götürmek artık bir refleks. Ama refleks doğal demek değildir — sonradan edinilmiştir, sonradan bırakılabilir.",
+      "en": "Reaching for your phone has become a reflex. But reflex doesn't mean natural — it was learned, and it can be unlearned.",
+      "de": "Zum Telefon zu greifen ist zum Reflex geworden. Aber Reflex bedeutet nicht natürlich — er wurde erlernt und kann verlernt werden.",
+      "fr": "Attraper ton téléphone est devenu un réflexe. Mais réflexe ne veut pas dire naturel — c'est appris, et ça peut se désapprendre.",
+      "ar": "أصبح مدّ يدك نحو الهاتف انعكاسًا تلقائيًا. لكن الانعكاس لا يعني الفطرة — فقد اكتُسِب، ويمكن التخلص منه.",
+      "ru": "Тянуться к телефону стало рефлексом. Но рефлекс — не значит естественное; он был приобретён, и от него можно избавиться.",
+      "es": "Alcanzar tu teléfono se ha convertido en un reflejo. Pero reflejo no significa natural — se aprendió, y se puede desaprender."
+    }
+  },
+  {
+    "id": 3,
+    "mode": "social_trap",
+    "author": "Teoman Duralı",
+    "text": {
+      "tr": "Fen ve teknoloji, kitlelerin afyonudur. Günümüzde geliştirilen fen araçları ve gereçleri, beyinleri uyuşturmaya matuftur.",
+      "en": "Science and technology are the opium of the masses. The scientific tools and devices developed today are designed to numb the mind.",
+      "de": "Wissenschaft und Technik sind das Opium der Massen. Die heute entwickelten wissenschaftlichen Geräte und Werkzeuge sind darauf ausgelegt, den Geist zu betäuben.",
+      "fr": "La science et la technologie sont l'opium des masses. Les outils scientifiques développés aujourd'hui sont conçus pour engourdir l'esprit.",
+      "ar": "العلم والتقنية أفيون الجماهير. إن الأدوات والأجهزة العلمية التي تُطوَّر اليوم مصمَّمة لتخدير العقول.",
+      "ru": "Наука и техника — опиум для масс. Научные инструменты и устройства, создаваемые сегодня, предназначены для того, чтобы одурманивать разум.",
+      "es": "La ciencia y la tecnología son el opio de las masas. Las herramientas científicas desarrolladas hoy están diseñadas para adormecer la mente."
+    },
+    "modernComment": {
+      "tr": "Elindeki cihaz seni bilgilendirmek için değil, uyuşturmak için tasarlandı.",
+      "en": "The device in your hand wasn't designed to inform you — it was designed to numb you.",
+      "de": "Das Gerät in deiner Hand wurde nicht entworfen, um dich zu informieren — sondern um dich zu betäuben.",
+      "fr": "L'appareil dans ta main n'a pas été conçu pour t'informer — il a été conçu pour t'engourdir.",
+      "ar": "الجهاز الذي بين يديك لم يُصمَّم ليُعلِمك — بل صُمِّم ليخدّرك.",
+      "ru": "Устройство в твоей руке создано не для того, чтобы информировать тебя, а для того, чтобы одурманивать.",
+      "es": "El dispositivo en tu mano no fue diseñado para informarte, sino para adormecerte."
+    }
+  },
+  {
+    "id": 4,
+    "mode": "social_trap",
+    "author": "Hz. Ali",
+    "text": {
+      "tr": "Söylediğin sözün esirisin; söylemediğin sözün efendisi.",
+      "en": "You are a slave to what you have said; master of what you have not.",
+      "de": "Du bist ein Sklave dessen, was du gesagt hast; Herr dessen, was du nicht gesagt hast.",
+      "fr": "Tu es esclave de ce que tu as dit; maître de ce que tu n'as pas dit.",
+      "ar": "أنت عبد ما قلت، وسيد ما لم تقل.",
+      "ru": "Ты раб сказанного и господин несказанного.",
+      "es": "Eres esclavo de lo que has dicho; amo de lo que no has dicho."
+    },
+    "modernComment": {
+      "tr": "Göndermeden önce bir kez daha düşün.",
+      "en": "Think one more time before you send.",
+      "de": "Denk noch einmal nach, bevor du sendest.",
+      "fr": "Réfléchis encore une fois avant d'envoyer.",
+      "ar": "فكّر مرة أخرى قبل الإرسال.",
+      "ru": "Подумай ещё раз перед отправкой.",
+      "es": "Piensa una vez más antes de enviar."
+    }
+  },
+  {
+    "id": 5,
+    "mode": "social_trap",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Gerçek müflis, kıyamette namaz, oruç ve zekatıyla gelip de insanlara hakaret etmiş, iftira atmış olandır.",
+      "en": "The true bankrupt is one who comes on Resurrection Day with prayers and fasts, but has insulted and slandered others.",
+      "de": "Der wahre Bankrotteur ist derjenige, der am Tag der Auferstehung mit Gebeten und Fasten kommt, aber andere beleidigt und verleumdet hat.",
+      "fr": "Le vrai failli est celui qui vient au Jour de la Résurrection avec des prières et des jeûnes, mais a insulté et calomnié les autres.",
+      "ar": "المفلس من أمتي من يأتي يوم القيامة بصلاة وصيام وزكاة، ويأتي وقد شتم هذا وقذف هذا.",
+      "ru": "Истинный банкрот — тот, кто явится в День воскресения с молитвами и постами, но оскорблял и клеветал на других.",
+      "es": "El verdadero arruinado es quien llega el Día de la Resurrección con oraciones y ayunos, pero insultó y calumnió a otros."
+    },
+    "modernComment": {
+      "tr": "Online alışkanlıkların ahirette de hesabı var.",
+      "en": "Your online habits will also be accounted for in the hereafter.",
+      "de": "Deine Online-Gewohnheiten werden auch im Jenseits zur Rechenschaft gezogen.",
+      "fr": "Tes habitudes en ligne seront aussi comptabilisées dans l'au-delà.",
+      "ar": "عاداتك عبر الإنترنت ستُحاسب عليها في الآخرة أيضاً.",
+      "ru": "Твои действия в интернете тоже будут учтены в загробной жизни.",
+      "es": "Tus hábitos en línea también serán contabilizados en el más allá."
+    }
+  },
+  {
+    "id": 6,
+    "mode": "social_trap",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Birbirinize karşı kin gütmeyin, birbirinize haset etmeyin, birbirinize sırt çevirmeyin.",
+      "en": "Do not hate one another, do not envy one another, do not turn away from one another.",
+      "de": "Hasst einander nicht, beneidet einander nicht, wendet euch nicht voneinander ab.",
+      "fr": "Ne vous haïssez pas les uns les autres, ne vous enviez pas les uns les autres, ne vous tournez pas le dos.",
+      "ar": "لا تحاسدوا ولا تناجشوا ولا تباغضوا ولا تدابروا.",
+      "ru": "Не ненавидьте друг друга, не завидуйте друг другу, не отворачивайтесь друг от друга.",
+      "es": "No se odien unos a otros, no se envidien unos a otros, no se den la espalda unos a otros."
+    },
+    "modernComment": {
+      "tr": "Sosyal medya kıskançlığın ve çekişmenin sergilendiği bir arena.",
+      "en": "Social media is an arena where envy and rivalry are put on display.",
+      "de": "Soziale Medien sind eine Arena, in der Neid und Rivalität zur Schau gestellt werden.",
+      "fr": "Les réseaux sociaux sont une arène où l'envie et la rivalité sont exposées.",
+      "ar": "وسائل التواصل الاجتماعي ساحة تُعرض فيها الغيرة والتنافس.",
+      "ru": "Социальные сети — арена, где напоказ выставляются зависть и соперничество.",
+      "es": "Las redes sociales son una arena donde la envidia y la rivalidad se exhiben."
+    }
+  },
+  {
+    "id": 7,
+    "mode": "social_trap",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Başkalarının zihinlerinde neler döndüğünü araştırma. Kendi zihnine odaklan.",
+      "en": "Do not indulge in thinking about what others are doing. Look at your own mind.",
+      "de": "Beschäftige dich nicht damit, was in den Köpfen anderer vorgeht. Schau auf deinen eigenen Geist.",
+      "fr": "Ne t'attarde pas à scruter ce qui se passe dans l'esprit des autres. Regarde ton propre esprit.",
+      "ar": "لا تتمعن فيما يدور في عقول الآخرين. انظر إلى عقلك أنت.",
+      "ru": "Не увлекайся изучением того, что происходит в умах других. Смотри на свой собственный разум.",
+      "es": "No te dediques a pensar en lo que hacen los demás. Mira tu propia mente."
+    },
+    "modernComment": {
+      "tr": "Timeline aslında başkalarının zihin akışı. Senin değil.",
+      "en": "The timeline is actually other people's stream of consciousness. Not yours.",
+      "de": "Der Feed ist eigentlich der Gedankenstrom anderer. Nicht deiner.",
+      "fr": "Le fil d'actualité, c'est le flux de pensées des autres. Pas le tien.",
+      "ar": "الجدول الزمني هو في الحقيقة تيار أفكار الآخرين. ليس تيارك أنت.",
+      "ru": "Лента — это, по сути, поток сознания других людей. Не твой.",
+      "es": "El feed es en realidad el flujo de conciencia de otros. No el tuyo."
+    }
+  },
+  {
+    "id": 8,
+    "mode": "social_trap",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Dikkatini nereye yöneltirsen, hayatını oraya yöneltirsin.",
+      "en": "The things you think about determine the quality of your mind.",
+      "de": "Das, worüber du nachdenkst, bestimmt die Qualität deines Geistes.",
+      "fr": "Les choses auxquelles tu penses déterminent la qualité de ton esprit.",
+      "ar": "ما تفكر فيه يحدد جودة عقلك.",
+      "ru": "То, о чём ты думаешь, определяет качество твоего разума.",
+      "es": "Las cosas en las que piensas determinan la calidad de tu mente."
+    },
+    "modernComment": {
+      "tr": "Bugün dikkatini nereye yönelttini?",
+      "en": "Where did your attention go today?",
+      "de": "Wohin hast du heute deine Aufmerksamkeit gelenkt?",
+      "fr": "Où as-tu dirigé ton attention aujourd'hui?",
+      "ar": "إلى أين ذهب انتباهك اليوم؟",
+      "ru": "Куда сегодня ушло твоё внимание?",
+      "es": "¿Adónde fue tu atención hoy?"
+    }
+  },
+  {
+    "id": 9,
+    "mode": "social_trap",
+    "author": "Sezai Karakoç",
+    "text": {
+      "tr": "İnsana verilecek en iyi öğüt şudur: Kendisine sunulan manevî zehirler, reddedilemez bir tutkuya dönüşmeden gözünü dört açması.",
+      "en": "The best counsel one can give: open your eyes wide before the spiritual poisons fed to you become a craving you can no longer refuse.",
+      "de": "Der beste Rat, den man geben kann: Öffne weit die Augen, bevor die geistigen Gifte, die man dir reicht, zu einer unwiderstehlichen Sucht werden.",
+      "fr": "Le meilleur conseil qu'on puisse donner: ouvre grand les yeux avant que les poisons spirituels qu'on te sert ne deviennent une passion irrésistible.",
+      "ar": "خيرُ نصيحةٍ تُسدى للإنسان: أن يفتحَ عينيهِ جيداً قبل أن تتحوّلَ السمومُ المعنويةُ التي تُقدَّمُ له إلى شغفٍ لا يُقاوَم.",
+      "ru": "Лучший совет человеку: широко открой глаза, пока духовные яды, что тебе подносят, не превратились в страсть, от которой уже не отказаться.",
+      "es": "El mejor consejo que se le puede dar a alguien: abre bien los ojos antes de que los venenos espirituales que te sirven se conviertan en una pasión irresistible."
+    },
+    "modernComment": {
+      "tr": "Bağımlılık bir gecede gelmez; her bildirimle azar azar yerleşir.",
+      "en": "Addiction doesn't arrive overnight; it settles in little by little, with every notification.",
+      "de": "Sucht kommt nicht über Nacht; sie nistet sich nach und nach ein, mit jeder Benachrichtigung.",
+      "fr": "La dépendance n'arrive pas du jour au lendemain; elle s'installe peu à peu, à chaque notification.",
+      "ar": "الإدمانُ لا يأتي بين عشيةٍ وضحاها؛ بل يستقرُّ شيئاً فشيئاً مع كلِّ إشعار.",
+      "ru": "Зависимость не приходит за ночь; она поселяется понемногу, с каждым уведомлением.",
+      "es": "La adicción no llega de la noche a la mañana; se instala poco a poco, con cada notificación."
+    }
+  },
+  {
+    "id": 10,
+    "mode": "social_trap",
+    "author": "İbn Haldun",
+    "text": {
+      "tr": "İnsanlar yaratılış itibarıyla birbirlerine benzerler; ancak güzel ahlaklı ve faziletli olmaları ile farklı olur.",
+      "en": "In their basic nature, people resemble one another; they differ only through good character and virtue.",
+      "de": "In ihrer grundlegenden Natur gleichen sich die Menschen; sie unterscheiden sich nur durch guten Charakter und Tugend.",
+      "fr": "Par nature, les hommes se ressemblent; ils ne se distinguent que par leur bon caractère et leur vertu.",
+      "ar": "الناس متشابهون في أصل الخِلقة، ولا يتفاضلون إلا بحسن الأخلاق والفضيلة.",
+      "ru": "По своей природе люди похожи друг на друга; различаются они лишь добрым нравом и добродетелью.",
+      "es": "En su naturaleza esencial, las personas se parecen entre sí; solo se diferencian por su buen carácter y virtud."
+    },
+    "modernComment": {
+      "tr": "Takipçi sayısı, beğeni, filtre... hiçbiri seni başkasından üstün ya da değersiz yapmaz. Sadece ahlakın yapar.",
+      "en": "Follower counts, likes, filters — none of them make you better or lesser than anyone else. Only your character does.",
+      "de": "Follower-Zahlen, Likes, Filter — nichts davon macht dich besser oder geringer als jemand anderen. Nur dein Charakter tut das.",
+      "fr": "Le nombre d'abonnés, les likes, les filtres — rien de tout cela ne te rend meilleur ou inférieur aux autres. Seul ton caractère le fait.",
+      "ar": "عدد المتابعين، الإعجابات، الفلاتر — لا شيء من هذا يجعلك أفضل أو أقل من غيرك. أخلاقك وحدها تفعل ذلك.",
+      "ru": "Число подписчиков, лайки, фильтры — ничто из этого не делает тебя лучше или хуже других. Только твой характер имеет значение.",
+      "es": "El número de seguidores, los likes, los filtros — nada de eso te hace mejor o peor que los demás. Solo tu carácter lo hace."
+    }
+  },
+  {
+    "id": 11,
+    "mode": "social_trap",
+    "author": "Seneca",
+    "text": {
+      "tr": "Vakitlerini çalanlardan sakın; zaman, hayatının ta kendisidir.",
+      "en": "Defend yourself against those who steal your time; time is life itself.",
+      "de": "Verteidige dich gegen jene, die deine Zeit stehlen; Zeit ist das Leben selbst.",
+      "fr": "Défends-toi contre ceux qui volent ton temps; le temps c'est la vie même.",
+      "ar": "احمِ نفسك ممن يسرقون وقتك؛ الوقت هو الحياة ذاتها.",
+      "ru": "Защищайся от тех, кто крадёт твоё время; время — это сама жизнь.",
+      "es": "Defiéndete de quienes te roban el tiempo; el tiempo es la vida misma."
+    },
+    "modernComment": {
+      "tr": "Her uygulama senin zamanını almak için tasarlanmış.",
+      "en": "Every app is designed to take your time.",
+      "de": "Jede App ist darauf ausgelegt, deine Zeit zu nehmen.",
+      "fr": "Chaque application est conçue pour prendre ton temps.",
+      "ar": "كل تطبيق مصمم ليأخذ وقتك.",
+      "ru": "Каждое приложение создано, чтобы забирать твоё время.",
+      "es": "Cada aplicación está diseñada para tomar tu tiempo."
+    }
+  },
+  {
+    "id": 12,
+    "mode": "social_trap",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "Başkalarının ne düşündüğü konusunda endişelenmeyi bıraktığımızda ne kadar çok kazanacağımızı bir düşün.",
+      "en": "Think how much we gain when we stop worrying about what others think.",
+      "de": "Denk daran, wie viel wir gewinnen, wenn wir aufhören, uns darum zu sorgen, was andere denken.",
+      "fr": "Imagine combien nous gagnerions si nous cessions de nous inquiéter de ce que les autres pensent.",
+      "ar": "فكر في كم سنكسب عندما نتوقف عن القلق بشأن ما يفكر فيه الآخرون.",
+      "ru": "Подумай, сколько мы выиграем, когда перестанем беспокоиться о том, что думают другие.",
+      "es": "Piensa en cuánto ganamos cuando dejamos de preocuparnos por lo que piensan los demás."
+    },
+    "modernComment": {
+      "tr": "Kaç beğeni aldığını kontrol etmeyi bıraktığında içinde huzur doğar.",
+      "en": "When you stop checking how many likes you got, peace arises within.",
+      "de": "Wenn du aufhörst zu überprüfen, wie viele Likes du bekommen hast, entsteht Frieden in dir.",
+      "fr": "Quand tu arrêtes de vérifier combien de likes tu as eu, la paix naît en toi.",
+      "ar": "عندما تتوقف عن التحقق من عدد الإعجابات التي حصلت عليها، يولد السلام في داخلك.",
+      "ru": "Когда ты перестаёшь проверять, сколько лайков получил, внутри рождается покой.",
+      "es": "Cuando dejas de verificar cuántos likes obtuviste, la paz nace dentro de ti."
+    }
+  },
+  {
+    "id": 13,
+    "mode": "social_trap",
+    "author": "Engin Geçtan",
+    "text": {
+      "tr": "Dünyada iki tür insan vardır: Yaşayanlar ve yaşayanları seyredip eleştirenler. Seyretmek ölümü, katılmak ise yaşamı simgeler.",
+      "en": "There are two kinds of people in the world: those who live, and those who watch the living and criticize them. To watch symbolizes death; to participate symbolizes life.",
+      "de": "Es gibt zwei Arten von Menschen auf der Welt: die, die leben, und die, die die Lebenden beobachten und kritisieren. Beobachten symbolisiert den Tod, Teilnehmen symbolisiert das Leben.",
+      "fr": "Il y a deux sortes de personnes dans le monde : celles qui vivent, et celles qui regardent les vivants et les critiquent. Regarder symbolise la mort, participer symbolise la vie.",
+      "ar": "يوجد نوعان من الناس في هذا العالم: أولئك الذين يعيشون، وأولئك الذين يراقبون الأحياء وينتقدونهم. المراقبة ترمز إلى الموت، والمشاركة ترمز إلى الحياة.",
+      "ru": "В мире есть два типа людей: те, кто живёт, и те, кто наблюдает за живущими и критикует их. Наблюдение символизирует смерть, участие символизирует жизнь.",
+      "es": "Hay dos tipos de personas en el mundo: las que viven, y las que observan a los que viven y las critican. Observar simboliza la muerte; participar simboliza la vida."
+    },
+    "modernComment": {
+      "tr": "Feed'i kaydırmak seyretmektir. Şimdi telefonu bırak ve katıl.",
+      "en": "Scrolling the feed is watching. Now put the phone down and participate.",
+      "de": "Durch den Feed zu scrollen ist Zuschauen. Leg jetzt das Telefon weg und mach mit.",
+      "fr": "Faire défiler le fil, c'est regarder. Pose maintenant ton téléphone et participe.",
+      "ar": "تصفح آخر الأخبار هو مشاهدة. الآن ضع هاتفك جانبًا وشارك.",
+      "ru": "Листать ленту — значит наблюдать. Теперь отложи телефон и прими участие.",
+      "es": "Desplazarse por el feed es observar. Ahora suelta el teléfono y participa."
+    }
+  },
+  {
+    "id": 14,
+    "mode": "social_trap",
+    "author": "İmam Gazali",
+    "text": {
+      "tr": "Konuşmak bir ok atmak gibidir. Yaydan çıktıktan sonra geri dönmez.",
+      "en": "Speaking is like shooting an arrow. Once it leaves the bow, it does not return.",
+      "de": "Sprechen ist wie einen Pfeil abschießen. Einmal abgeschossen, kehrt er nicht zurück.",
+      "fr": "Parler c'est comme tirer une flèche. Une fois lâchée de l'arc, elle ne revient pas.",
+      "ar": "الكلام كرمي السهم. بمجرد أن يغادر القوس لا يعود.",
+      "ru": "Говорить — как пускать стрелу. Покинув лук, она не возвращается.",
+      "es": "Hablar es como disparar una flecha. Una vez que sale del arco, no regresa."
+    },
+    "modernComment": {
+      "tr": "'Sil' tuşu sözü geri almıyor, sadece gizliyor.",
+      "en": "The 'delete' button doesn't take back words, it just hides them.",
+      "de": "Die 'Löschen'-Taste macht Worte nicht ungesagt, sie versteckt sie nur.",
+      "fr": "Le bouton 'supprimer' n'efface pas les mots, il les cache seulement.",
+      "ar": "زر الحذف لا يسترد الكلام، بل يخفيه فقط.",
+      "ru": "Кнопка «удалить» не забирает слова обратно, она лишь скрывает их.",
+      "es": "El botón 'eliminar' no devuelve las palabras, solo las esconde."
+    }
+  },
+  {
+    "id": 15,
+    "mode": "social_trap",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Dilini fren et. İnsanlar arasına katıldığında fazla konuşmaktan kaçın.",
+      "en": "Control your tongue. When in company, avoid talking too much.",
+      "de": "Halte deine Zunge im Zaum. Meide es, zu viel zu reden, wenn du unter Menschen bist.",
+      "fr": "Maîtrise ta langue. En compagnie, évite de trop parler.",
+      "ar": "أمسك لسانك. تجنب الإفراط في الكلام وسط الناس.",
+      "ru": "Обуздай свой язык. В обществе избегай говорить лишнее.",
+      "es": "Controla tu lengua. En compañía, evita hablar demasiado."
+    },
+    "modernComment": {
+      "tr": "Takipçi sayısı değil, söylediklerinin kalitesi sayılır.",
+      "en": "It's not your follower count that matters, but the quality of what you say.",
+      "de": "Es zählt nicht die Anzahl deiner Follower, sondern die Qualität dessen, was du sagst.",
+      "fr": "Ce n'est pas le nombre de tes abonnés qui compte, mais la qualité de ce que tu dis.",
+      "ar": "ليس عدد متابعيك ما يهم، بل جودة ما تقوله.",
+      "ru": "Важно не количество твоих подписчиков, а качество того, что ты говоришь.",
+      "es": "No es tu número de seguidores lo que importa, sino la calidad de lo que dices."
+    }
+  },
+  {
+    "id": 16,
+    "mode": "social_trap",
+    "author": "Cemil Meriç",
+    "text": {
+      "tr": "Kendini yığın hâline getiren bir millet payidar olamaz.",
+      "en": "A nation that reduces itself to a crowd cannot endure.",
+      "de": "Ein Volk, das sich zur Masse macht, kann nicht bestehen.",
+      "fr": "Une nation qui se réduit à une foule ne peut durer.",
+      "ar": "أمّةٌ تجعلُ من نفسها حشداً لا تَبقى ولا تَدوم.",
+      "ru": "Народ, превращающий себя в толпу, не устоит.",
+      "es": "Una nación que se convierte en masa no puede perdurar."
+    },
+    "modernComment": {
+      "tr": "Herkesin aynı şeyi paylaştığı yerde sen de bir yığının parçasısın.",
+      "en": "Where everyone shares the same thing, you too are just part of the crowd.",
+      "de": "Wo alle dasselbe teilen, bist auch du nur Teil der Masse.",
+      "fr": "Là où tout le monde partage la même chose, tu n'es qu'une partie de la foule.",
+      "ar": "حيثُ ينشرُ الجميعُ الشيءَ نفسَه، تغدو أنت أيضاً جزءاً من الحشد.",
+      "ru": "Там, где все делятся одним и тем же, ты тоже лишь часть толпы.",
+      "es": "Donde todos comparten lo mismo, tú también eres parte de la masa."
+    }
+  },
+  {
+    "id": 17,
+    "mode": "social_trap",
+    "author": "Konfüçyüs",
+    "text": {
+      "tr": "İnsanların beni tanımamasına üzülmem; asıl üzüntüm, benim insanları tanımamamdır.",
+      "en": "I will not be afflicted at men's not knowing me; I will be afflicted that I do not know men.",
+      "de": "Es betrübt mich nicht, dass die Menschen mich nicht kennen; es betrübt mich, dass ich die Menschen nicht kenne.",
+      "fr": "Je ne m'afflige pas que les hommes ne me connaissent pas; je m'afflige de ne pas connaître les hommes.",
+      "ar": "لا يحزنني أن لا يعرفني الناس؛ بل يحزنني أن لا أعرف الناس.",
+      "ru": "Меня не печалит, что люди не знают меня; меня печалит, что я не знаю людей.",
+      "es": "No me aflige que los hombres no me conozcan; me aflige que yo no conozca a los hombres."
+    },
+    "modernComment": {
+      "tr": "Profilinin kaç kişi tarafından görüldüğünü sayıyorsun. Karşındakini gerçekten tanımaya kaç dakika ayırdın?",
+      "en": "You count how many people saw your profile. How many minutes did you spend actually getting to know someone?",
+      "de": "Du zählst, wie viele Leute dein Profil gesehen haben. Wie viele Minuten hast du wirklich damit verbracht, jemanden kennenzulernen?",
+      "fr": "Tu comptes combien de personnes ont vu ton profil. Combien de minutes as-tu vraiment passées à connaître quelqu'un?",
+      "ar": "تحسب كم شخصاً شاهد ملفك الشخصي. كم دقيقة قضيتها فعلاً في التعرف على أحد؟",
+      "ru": "Ты считаешь, сколько людей увидели твой профиль. А сколько минут ты потратил, чтобы по-настоящему узнать кого-то?",
+      "es": "Cuentas cuántas personas vieron tu perfil. ¿Cuántos minutos dedicaste realmente a conocer a alguien?"
+    }
+  },
+  {
+    "id": 18,
+    "mode": "social_trap",
+    "author": "Hadis",
+    "text": {
+      "tr": "İnsanların en hayırlısı, insanlara en faydalı olanıdır.",
+      "en": "The best of people are those who are most beneficial to people.",
+      "de": "Die Besten der Menschen sind jene, die den Menschen am nützlichsten sind.",
+      "fr": "Les meilleurs des gens sont ceux qui sont les plus bénéfiques aux gens.",
+      "ar": "خير الناس أنفعهم للناس.",
+      "ru": "Лучший из людей тот, кто приносит наибольшую пользу людям.",
+      "es": "Los mejores de las personas son quienes más beneficio aportan a las personas."
+    },
+    "modernComment": {
+      "tr": "Bugün kaç kişiye gerçekten faydalı oldun?",
+      "en": "How many people did you genuinely benefit today?",
+      "de": "Wie vielen Menschen hast du heute wirklich geholfen?",
+      "fr": "À combien de personnes as-tu vraiment été utile aujourd'hui?",
+      "ar": "كم شخصاً أفدته حقاً اليوم؟",
+      "ru": "Скольким людям ты сегодня по-настоящему принёс пользу?",
+      "es": "¿A cuántas personas beneficiaste genuinamente hoy?"
+    }
+  },
+  {
+    "id": 19,
+    "mode": "social_trap",
+    "author": "İmam Gazali",
+    "text": {
+      "tr": "Dilin hareketi, kalbin tercümesidir.",
+      "en": "The movement of the tongue is the translation of the heart.",
+      "de": "Die Bewegung der Zunge ist die Übersetzung des Herzens.",
+      "fr": "Le mouvement de la langue est la traduction du cœur.",
+      "ar": "حركة اللسان ترجمة للقلب.",
+      "ru": "Движение языка — это перевод сердца.",
+      "es": "El movimiento de la lengua es la traducción del corazón."
+    },
+    "modernComment": {
+      "tr": "Paylaştıkların, içinin yansımasıdır.",
+      "en": "What you share is a reflection of what's inside you.",
+      "de": "Was du teilst, ist ein Spiegelbild dessen, was in dir ist.",
+      "fr": "Ce que tu partages est le reflet de ce qui est en toi.",
+      "ar": "ما تشاركه انعكاس لما بداخلك.",
+      "ru": "То, чем ты делишься, — отражение того, что внутри тебя.",
+      "es": "Lo que compartes es un reflejo de lo que hay dentro de ti."
+    }
+  },
+  {
+    "id": 20,
+    "mode": "social_trap",
+    "author": "İbn Kayyim el-Cevziyye",
+    "text": {
+      "tr": "Kalp bir aynaya benzer; günah onu karartır, tövbe onu parlatır.",
+      "en": "The heart is like a mirror; sin darkens it, repentance polishes it.",
+      "de": "Das Herz ist wie ein Spiegel; Sünde verdunkelt es, Reue poliert es.",
+      "fr": "Le cœur est comme un miroir; le péché l'assombrit, le repentir le polit.",
+      "ar": "القلب كالمرآة؛ الذنب يكدّره والتوبة تصقله.",
+      "ru": "Сердце подобно зеркалу; грех его омрачает, покаяние — полирует.",
+      "es": "El corazón es como un espejo; el pecado lo oscurece, el arrepentimiento lo pule."
+    },
+    "modernComment": {
+      "tr": "Her kaydırma, her yorum kalbine bir iz bırakıyor.",
+      "en": "Every swipe, every comment leaves a mark on your heart.",
+      "de": "Jedes Wischen, jeder Kommentar hinterlässt eine Spur in deinem Herzen.",
+      "fr": "Chaque glissement, chaque commentaire laisse une trace sur ton cœur.",
+      "ar": "كل تمرير، كل تعليق يترك أثراً في قلبك.",
+      "ru": "Каждый свайп, каждый комментарий оставляет след на твоём сердце.",
+      "es": "Cada deslizamiento, cada comentario deja una marca en tu corazón."
+    }
+  },
+  {
+    "id": 21,
+    "mode": "social_trap",
+    "author": "Cemil Meriç",
+    "text": {
+      "tr": "Başkalarının sözleriyle yetinmek, her konuda başkasının anlayışına, başkasının fikirlerine başvurmak, alışkanlıkların en kötüsü.",
+      "en": "To make do with the words of others, to lean on another's understanding and ideas in all things — this is the worst of habits.",
+      "de": "Sich mit den Worten anderer zu begnügen, sich in allem auf fremdes Verständnis und fremde Gedanken zu stützen — das ist die schlimmste aller Gewohnheiten.",
+      "fr": "Se contenter des mots d'autrui, recourir en tout à la compréhension et aux idées d'un autre — c'est la pire des habitudes.",
+      "ar": "أن تكتفيَ بكلامِ الآخرين، وأن تستندَ في كلِّ شيءٍ إلى فهمِ غيرك وأفكارِه — تلك أسوأُ العادات.",
+      "ru": "Довольствоваться чужими словами, во всём опираться на чужое разумение и чужие мысли — худшая из привычек.",
+      "es": "Conformarse con las palabras de otros, recurrir en todo al entendimiento y a las ideas ajenas — ese es el peor de los hábitos."
+    },
+    "modernComment": {
+      "tr": "Akış başkalarının fikirleriyle dolu. Seninkiler nerede?",
+      "en": "The feed is full of other people's opinions. Where are yours?",
+      "de": "Der Feed ist voll mit den Meinungen anderer. Wo sind deine?",
+      "fr": "Le fil est rempli des opinions des autres. Où sont les tiennes?",
+      "ar": "الجدولُ مليءٌ بآراءِ الآخرين. فأين آراؤك أنت؟",
+      "ru": "Лента полна чужих мнений. А где твои?",
+      "es": "El feed está lleno de las opiniones de otros. ¿Dónde están las tuyas?"
+    }
+  },
+  {
+    "id": 22,
+    "mode": "social_trap",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Kişinin kendisini ilgilendirmeyen şeyleri terk etmesi, olgunluğundandır.",
+      "en": "Part of the perfection of one's faith is leaving that which does not concern him.",
+      "de": "Zur Vollkommenheit des Glaubens gehört es, das zu lassen, was einen nichts angeht.",
+      "fr": "La perfection de la foi d'une personne réside dans le fait d'abandonner ce qui ne la concerne pas.",
+      "ar": "من حسن إسلام المرء تركه ما لا يعنيه.",
+      "ru": "Из признаков совершенства веры человека — оставление того, что его не касается.",
+      "es": "Parte de la perfección de la fe es dejar lo que no te concierne."
+    },
+    "modernComment": {
+      "tr": "Keşfette hiç tanımadığın insanların tartışmalarını izliyorsun. Bu seni gerçekten ilgilendiriyor mu?",
+      "en": "You're watching strangers argue on Explore. Does this really concern you?",
+      "de": "Du schaust dir Streitigkeiten fremder Menschen an. Betrifft dich das wirklich?",
+      "fr": "Tu regardes des inconnus se disputer sur Explore. Est-ce que ça te concerne vraiment?",
+      "ar": "أنت تشاهد غرباء يتجادلون في الاستكشاف. هل يعنيك هذا حقاً؟",
+      "ru": "Ты смотришь, как незнакомцы спорят в разделе Поиска. Разве это тебя касается?",
+      "es": "Estás viendo a extraños discutir en Explorar. ¿Esto realmente te concierne?"
+    }
+  },
+  {
+    "id": 23,
+    "mode": "social_trap",
+    "author": "Yunus Emre",
+    "text": {
+      "tr": "Söz ola kese savaşı, söz ola kestire başı.",
+      "en": "A word can end a war; a word can cost a head.",
+      "de": "Ein Wort kann Kriege beenden; ein Wort kann Leben kosten.",
+      "fr": "Un mot peut mettre fin à une guerre; un mot peut coûter une vie.",
+      "ar": "الكلمة قد تنهي حرباً، والكلمة قد تُكلّف رأساً.",
+      "ru": "Слово может закончить войну; слово может стоить головы.",
+      "es": "Una palabra puede terminar una guerra; una palabra puede costar una vida."
+    },
+    "modernComment": {
+      "tr": "Klavyede yazılan da sözdür.",
+      "en": "What you type is also a word.",
+      "de": "Was du tippst, ist auch ein Wort.",
+      "fr": "Ce que tu tapes est aussi une parole.",
+      "ar": "ما تكتبه على لوحة المفاتيح هو أيضاً كلام.",
+      "ru": "То, что ты печатаешь, тоже слово.",
+      "es": "Lo que escribes en el teclado también es una palabra."
+    }
+  },
+  {
+    "id": 24,
+    "mode": "social_trap",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "İnsanın en büyük hatası, mutluluğu dışarıda aramasıdır.",
+      "en": "Man's greatest mistake is seeking happiness outside himself.",
+      "de": "Des Menschen größter Fehler ist es, Glück außerhalb von sich zu suchen.",
+      "fr": "La plus grande erreur de l'homme est de chercher le bonheur à l'extérieur de lui-même.",
+      "ar": "أكبر خطأ يرتكبه الإنسان هو البحث عن السعادة في الخارج.",
+      "ru": "Величайшая ошибка человека — искать счастье вне себя.",
+      "es": "El mayor error del hombre es buscar la felicidad fuera de sí mismo."
+    },
+    "modernComment": {
+      "tr": "Kaç beğeni alırsan al, iç boşluk dolmaz.",
+      "en": "No matter how many likes you get, the inner void doesn't fill.",
+      "de": "Egal wie viele Likes du bekommst, die innere Leere füllt sich nicht.",
+      "fr": "Peu importe combien de likes tu obtiens, le vide intérieur ne se remplit pas.",
+      "ar": "بغض النظر عن عدد الإعجابات التي تحصل عليها، الفراغ الداخلي لا يمتلئ.",
+      "ru": "Сколько бы лайков ты ни получил, внутренняя пустота не заполнится.",
+      "es": "Sin importar cuántos likes consigas, el vacío interior no se llena."
+    }
+  },
+  {
+    "id": 25,
+    "mode": "social_trap",
+    "author": "Kur'an-ı Kerim",
+    "text": {
+      "tr": "Ey iman edenler! Zannın çoğundan kaçının. Çünkü zannın bir kısmı günahtır.",
+      "en": "O you who believe! Avoid much suspicion, for some suspicion is a sin.",
+      "de": "O ihr Gläubigen! Meidet viele Vermutungen, denn ein Teil der Vermutungen ist eine Sünde.",
+      "fr": "Ô vous qui croyez! Évitez beaucoup de suppositions, car une partie des suppositions est un péché.",
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِّنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ.",
+      "ru": "О верующие! Избегайте многих подозрений, ибо часть подозрений является грехом.",
+      "es": "¡Oh creyentes! Eviten muchas suposiciones, pues algunas suposiciones son pecado."
+    },
+    "modernComment": {
+      "tr": "Başkasının niyetini bilmeden yorum yazmak zandır.",
+      "en": "Commenting without knowing someone's intention is assumption.",
+      "de": "Zu kommentieren, ohne die Absicht jemandes zu kennen, ist Vermutung.",
+      "fr": "Commenter sans connaître l'intention de quelqu'un, c'est supposer.",
+      "ar": "التعليق دون معرفة نية شخص ما هو ظن.",
+      "ru": "Комментировать, не зная намерений человека, — это домысел.",
+      "es": "Comentar sin conocer la intención de alguien es suposición."
+    }
+  },
+  {
+    "id": 26,
+    "mode": "social_trap",
+    "author": "Kur'an-ı Kerim",
+    "text": {
+      "tr": "İnsan hiçbir söz söylemez ki yanında, onu gözetleyen hazır bir görevli bulunmasın.",
+      "en": "Man does not utter a single word without a vigilant observer beside him, ready to note it.",
+      "de": "Kein Mensch spricht ein Wort, ohne dass ein bereiter Beobachter neben ihm ist.",
+      "fr": "L'homme ne prononce pas un seul mot sans qu'un observateur vigilant soit auprès de lui.",
+      "ar": "ما يلفظ من قول إلا لديه رقيب عتيد.",
+      "ru": "Человек не произносит ни слова, не имея рядом бдительного наблюдателя.",
+      "es": "El hombre no pronuncia una sola palabra sin tener a su lado un observador vigilante."
+    },
+    "modernComment": {
+      "tr": "Algoritmadan önce Allah biliyor.",
+      "en": "Allah knows before the algorithm does.",
+      "de": "Allah weiß es, bevor der Algorithmus es weiß.",
+      "fr": "Allah sait avant l'algorithme.",
+      "ar": "الله يعلم قبل الخوارزمية.",
+      "ru": "Аллах знает раньше алгоритма.",
+      "es": "Alá sabe antes que el algoritmo."
+    }
+  },
+  {
+    "id": 27,
+    "mode": "social_trap",
+    "author": "Aliya İzzetbegoviç",
+    "text": {
+      "tr": "Kendi bedenimizin ağırlığını nasıl fark etmeden taşıyorsak, kendi kusurlarımızı ve zaaflarımızı da öyle fark etmeyiz — yalnızca başkalarınınkini görürüz.",
+      "en": "Just as we carry the weight of our own body unconsciously, so we do not perceive our own defects and vices, but only those of other people.",
+      "de": "So wie wir das Gewicht unseres eigenen Körpers unbewusst tragen, so nehmen wir auch unsere eigenen Fehler und Schwächen nicht wahr — nur die der anderen.",
+      "fr": "Tout comme nous portons inconsciemment le poids de notre propre corps, nous ne percevons pas nos propres défauts et vices, mais seulement ceux des autres.",
+      "ar": "كما نحمل وزن أجسادنا دون أن نشعر به، كذلك لا ندرك عيوبنا ورذائلنا، بل نرى فقط عيوب الآخرين.",
+      "ru": "Подобно тому как мы неосознанно несём вес собственного тела, мы не замечаем своих недостатков и пороков — лишь чужие.",
+      "es": "Así como cargamos inconscientemente el peso de nuestro propio cuerpo, tampoco percibimos nuestros propios defectos y vicios, sino solo los de los demás."
+    },
+    "modernComment": {
+      "tr": "Başkasının paylaşımını yargılamak bir saniye sürer. Kendi zaaflarını görmek bir ömür.",
+      "en": "Judging someone else's post takes a second. Seeing your own flaws takes a lifetime.",
+      "de": "Den Beitrag eines anderen zu verurteilen dauert eine Sekunde. Die eigenen Schwächen zu sehen dauert ein Leben lang.",
+      "fr": "Juger la publication de quelqu'un d'autre prend une seconde. Voir ses propres défauts prend toute une vie.",
+      "ar": "الحكم على منشور شخص آخر يستغرق ثانية واحدة. رؤية عيوبك الخاصة تستغرق عمرًا كاملاً.",
+      "ru": "Осудить чужой пост — дело секунды. Увидеть собственные недостатки — дело всей жизни.",
+      "es": "Juzgar la publicación de otra persona toma un segundo. Ver tus propios defectos toma toda una vida."
+    }
+  },
+  {
+    "id": 28,
+    "mode": "social_trap",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Kim Allah'a ve ahiret gününe iman ediyorsa ya hayır söylesin ya da sussun.",
+      "en": "Whoever believes in Allah and the Last Day should say something good or remain silent.",
+      "de": "Wer an Allah und den Jüngsten Tag glaubt, soll Gutes sagen oder schweigen.",
+      "fr": "Que celui qui croit en Allah et au Jour dernier dise quelque chose de bien ou garde le silence.",
+      "ar": "من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت.",
+      "ru": "Кто верит в Аллаха и Судный день — пусть говорит благое или молчит.",
+      "es": "Quien crea en Alá y en el Día del Juicio, que diga algo bueno o que guarde silencio."
+    },
+    "modernComment": {
+      "tr": "Her gördüğüne yorum yazmak zorunda değilsin.",
+      "en": "You don't have to comment on everything you see.",
+      "de": "Du musst nicht auf alles kommentieren, was du siehst.",
+      "fr": "Tu n'es pas obligé de commenter tout ce que tu vois.",
+      "ar": "لست مضطراً للتعليق على كل ما تراه.",
+      "ru": "Тебе не обязательно комментировать всё, что ты видишь.",
+      "es": "No tienes que comentar todo lo que ves."
+    }
+  },
+  {
+    "id": 29,
+    "mode": "social_trap",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "Çoğu insan ne istediğini bilmez, ne de istediğini bulur.",
+      "en": "Most people don't know what they want, nor do they find it.",
+      "de": "Die meisten Menschen wissen nicht, was sie wollen, und finden es auch nicht.",
+      "fr": "La plupart des gens ne savent pas ce qu'ils veulent, et ne le trouvent pas non plus.",
+      "ar": "معظم الناس لا يعرفون ما يريدون، ولا يجدونه.",
+      "ru": "Большинство людей не знают, чего хотят, и не находят этого.",
+      "es": "La mayoría de la gente no sabe lo que quiere, ni lo encuentra."
+    },
+    "modernComment": {
+      "tr": "Algoritma bunu zaten biliyor ve senin için seçiyor.",
+      "en": "The algorithm already knows and chooses for you.",
+      "de": "Der Algorithmus weiß es bereits und wählt für dich.",
+      "fr": "L'algorithme le sait déjà et choisit pour toi.",
+      "ar": "الخوارزمية تعرف ذلك وتختار نيابةً عنك.",
+      "ru": "Алгоритм уже знает и выбирает за тебя.",
+      "es": "El algoritmo ya lo sabe y elige por ti."
+    }
+  },
+  {
+    "id": 30,
+    "mode": "social_trap",
+    "author": "Irvin Yalom",
+    "text": {
+      "tr": "Birbirimize ne kadar yaklaşırsak yaklaşalım, aramızda kapanmayan son bir boşluk kalır; her birimiz varoluşa yalnız gireriz ve ondan yalnız ayrılmak zorundayızdır.",
+      "en": "No matter how close each of us becomes to another, there remains a final, unbridgeable gap; each of us enters existence alone and must depart from it alone.",
+      "de": "Wie nah wir einander auch kommen, es bleibt eine letzte, unüberbrückbare Kluft; jeder von uns tritt allein ins Dasein und muss es allein wieder verlassen.",
+      "fr": "Aussi proches que nous devenions les uns des autres, il subsiste un dernier fossé infranchissable; chacun de nous entre seul dans l'existence et doit en sortir seul.",
+      "ar": "مهما اقتربنا من بعضنا البعض، تبقى هوّة أخيرة لا تُردَم؛ كلٌّ منّا يدخل الوجود وحيداً وعليه أن يرحل عنه وحيداً.",
+      "ru": "Как бы близко мы ни сходились друг с другом, между нами остаётся последняя, непреодолимая пропасть; каждый из нас входит в существование в одиночестве и должен покинуть его в одиночестве.",
+      "es": "Por más que nos acerquemos unos a otros, queda una brecha final e infranqueable; cada uno de nosotros entra en la existencia solo y debe partir de ella solo."
+    },
+    "modernComment": {
+      "tr": "500 takipçin olabilir. Gece 3'te seninle aynı boşluğu hiçbiri paylaşmıyor.",
+      "en": "You might have 500 followers. At 3 a.m., none of them share that same void with you.",
+      "de": "Du hast vielleicht 500 Follower. Um 3 Uhr nachts teilt keiner von ihnen diese Leere mit dir.",
+      "fr": "Tu as peut-être 500 abonnés. À 3 heures du matin, aucun d'eux ne partage ce même vide avec toi.",
+      "ar": "قد يكون لديك 500 متابع. في الساعة الثالثة فجراً، لا أحد منهم يشاركك ذلك الفراغ نفسه.",
+      "ru": "У тебя может быть 500 подписчиков. В три часа ночи ни один из них не разделяет с тобой эту пустоту.",
+      "es": "Puede que tengas 500 seguidores. A las 3 de la madrugada, ninguno de ellos comparte ese mismo vacío contigo."
+    }
+  },
+  {
+    "id": 31,
+    "mode": "social_trap",
+    "author": "İbn Kayyim el-Cevziyye",
+    "text": {
+      "tr": "Dilin günahları bedenin günahlarından daha tehlikelidir; çünkü dil hem dünyayı hem ahireti mahveder.",
+      "en": "The sins of the tongue are more dangerous than those of the body; for the tongue can ruin both this world and the hereafter.",
+      "de": "Die Sünden der Zunge sind gefährlicher als die des Körpers; denn die Zunge kann sowohl diese Welt als auch das Jenseits ruinieren.",
+      "fr": "Les péchés de la langue sont plus dangereux que ceux du corps; car la langue peut ruiner à la fois ce monde et l'au-delà.",
+      "ar": "ذنوب اللسان أخطر من ذنوب البدن؛ فإن اللسان يفسد الدنيا والآخرة معاً.",
+      "ru": "Грехи языка опаснее грехов тела; ибо язык может разрушить и этот мир, и загробный.",
+      "es": "Los pecados de la lengua son más peligrosos que los del cuerpo; pues la lengua puede arruinar este mundo y el más allá."
+    },
+    "modernComment": {
+      "tr": "Bir yorum her ikisine de zarar verebilir.",
+      "en": "A single comment can harm both.",
+      "de": "Ein einziger Kommentar kann beides schaden.",
+      "fr": "Un seul commentaire peut nuire aux deux.",
+      "ar": "تعليق واحد قد يضر بكليهما.",
+      "ru": "Один комментарий может навредить обоим.",
+      "es": "Un solo comentario puede dañar ambos."
+    }
+  },
+  {
+    "id": 32,
+    "mode": "social_trap",
+    "author": "Sabahattin Ali",
+    "text": {
+      "tr": "Görüyorum ki, başka yollardan gittiğimiz halde ikimiz de aynı neticeye varmışız: İkimiz de birer insan arıyoruz, kendi insanımızı...",
+      "en": "I see that, though we walked different roads, we both arrived at the same conclusion: we are each searching for a human being — our own true human being...",
+      "de": "Ich sehe, dass wir, obwohl wir verschiedene Wege gegangen sind, beide zum selben Schluss gekommen sind: Wir suchen beide einen Menschen — unseren eigenen Menschen...",
+      "fr": "Je vois que, bien qu'ayant emprunté des chemins différents, nous sommes tous deux arrivés à la même conclusion: nous cherchons chacun un être humain — notre propre être humain...",
+      "ar": "أرى أننا، وإن سلكنا طرقاً مختلفة، وصلنا كلانا إلى النتيجة ذاتها: كلانا يبحث عن إنسان — عن إنساننا الحقيقي...",
+      "ru": "Я вижу, что, хотя мы шли разными путями, оба пришли к одному и тому же: каждый из нас ищет человека — своего собственного человека...",
+      "es": "Veo que, aunque tomamos caminos distintos, ambos llegamos a la misma conclusión: cada uno busca a un ser humano — su propio ser humano verdadero..."
+    },
+    "modernComment": {
+      "tr": "Binlerce 'takip'in arasında, gerçekten aradığın o tek insanı hiç bulamıyorsun.",
+      "en": "Among thousands of 'follows,' you never quite find that one real person you're actually looking for.",
+      "de": "Unter tausenden 'Followern' findest du nie den einen wirklichen Menschen, den du eigentlich suchst.",
+      "fr": "Parmi des milliers d'abonnements, tu ne trouves jamais cette seule personne réelle que tu cherches vraiment.",
+      "ar": "بين آلاف 'المتابَعين'، لا تجد أبداً ذلك الشخص الحقيقي الوحيد الذي تبحث عنه فعلاً.",
+      "ru": "Среди тысяч «подписок» ты так и не находишь того единственного настоящего человека, которого на самом деле ищешь.",
+      "es": "Entre miles de 'seguidos', nunca encuentras a esa única persona real que en verdad estás buscando."
+    }
+  },
+  {
+    "id": 33,
+    "mode": "social_trap",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Müslüman, dilinden ve elinden diğer Müslümanların güvende olduğu kişidir.",
+      "en": "A Muslim is one from whose tongue and hand others are safe.",
+      "de": "Ein Muslim ist derjenige, vor dessen Zunge und Hand andere sicher sind.",
+      "fr": "Un musulman est celui dont la langue et la main ne nuisent pas aux autres.",
+      "ar": "المسلم من سلم المسلمون من لسانه ويده.",
+      "ru": "Мусульманин — тот, от чьего языка и рук в безопасности другие.",
+      "es": "Un musulmán es aquel de cuya lengua y manos están seguros los demás."
+    },
+    "modernComment": {
+      "tr": "Parmak ucuyla verilen zarar da hesapta.",
+      "en": "Harm done with a fingertip also counts.",
+      "de": "Schaden, der mit einer Fingerspitze angerichtet wird, zählt auch.",
+      "fr": "Le mal causé du bout des doigts compte aussi.",
+      "ar": "الضرر الذي يُلحق بأطراف الأصابع يُحاسب عليه أيضاً.",
+      "ru": "Вред, нанесённый кончиком пальца, тоже в счёт.",
+      "es": "El daño hecho con la punta de un dedo también cuenta."
+    }
+  },
+  {
+    "id": 34,
+    "mode": "social_trap",
+    "author": "Sezai Karakoç",
+    "text": {
+      "tr": "İnsan, çağımızda gönül tarlasına durmadan put dikiyor.",
+      "en": "In our age, man keeps planting idols in the field of his heart.",
+      "de": "In unserem Zeitalter pflanzt der Mensch unablässig Götzen in den Acker seines Herzens.",
+      "fr": "À notre époque, l'homme ne cesse de planter des idoles dans le champ de son cœur.",
+      "ar": "في عصرنا، لا يكفُّ الإنسانُ عن غرسِ الأصنامِ في حقلِ قلبه.",
+      "ru": "В наш век человек без устали сажает идолов на поле своего сердца.",
+      "es": "En nuestra era, el hombre no deja de plantar ídolos en el campo de su corazón."
+    },
+    "modernComment": {
+      "tr": "Her yeni ekran, gönlüne diktiğin yeni bir put.",
+      "en": "Every new screen is another idol you plant in your heart.",
+      "de": "Jeder neue Bildschirm ist ein weiterer Götze, den du in dein Herz pflanzt.",
+      "fr": "Chaque nouvel écran est une nouvelle idole que tu plantes dans ton cœur.",
+      "ar": "كلُّ شاشةٍ جديدةٍ صنمٌ جديدٌ تغرسه في قلبك.",
+      "ru": "Каждый новый экран — ещё один идол, что ты сажаешь в своё сердце.",
+      "es": "Cada nueva pantalla es otro ídolo que plantas en tu corazón."
+    }
+  },
+  {
+    "id": 35,
+    "mode": "social_trap",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Başkasının sana nasıl davrandığı onun karakterini gösterir; senin nasıl tepki verdiğin seninki.",
+      "en": "How others treat you reveals their character; how you respond reveals yours.",
+      "de": "Wie andere dich behandeln, zeigt ihren Charakter; wie du reagierst, zeigt deinen.",
+      "fr": "La façon dont les autres te traitent révèle leur caractère; ta réaction révèle le tien.",
+      "ar": "كيف يعاملك الآخرون يكشف عن طباعهم؛ وكيف تستجيب يكشف عن طباعك.",
+      "ru": "То, как с тобой обращаются другие, говорит об их характере; то, как ты реагируешь, — о твоём.",
+      "es": "Cómo te tratan los demás revela su carácter; cómo respondes revela el tuyo."
+    },
+    "modernComment": {
+      "tr": "Biri seni ekranda provoke ettiğinde, cevap vermek zorunda değilsin.",
+      "en": "When someone provokes you online, you don't have to respond.",
+      "de": "Wenn jemand dich online provoziert, musst du nicht antworten.",
+      "fr": "Quand quelqu'un te provoque en ligne, tu n'as pas à répondre.",
+      "ar": "عندما يستفزك أحدهم عبر الإنترنت، لست مضطراً للرد.",
+      "ru": "Когда кто-то провоцирует тебя в интернете, ты не обязан отвечать.",
+      "es": "Cuando alguien te provoca en línea, no tienes que responder."
+    }
+  },
+  {
+    "id": 36,
+    "mode": "social_trap",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "Aptal bir adamı tanımak isterseniz, çok konuşan biriyle konuşun.",
+      "en": "If you want to know a fool, talk to someone who talks too much.",
+      "de": "Wenn du einen Narren kennenlernen willst, sprich mit jemandem, der zu viel redet.",
+      "fr": "Si tu veux connaître un sot, parle à quelqu'un qui parle trop.",
+      "ar": "إذا أردت أن تعرف أحمق، تحدث إلى شخص يتحدث كثيراً.",
+      "ru": "Хочешь познать дурака — поговори с тем, кто много болтает.",
+      "es": "Si quieres conocer a un tonto, habla con alguien que hable demasiado."
+    },
+    "modernComment": {
+      "tr": "Sosyal medya çok konuşuyor.",
+      "en": "Social media talks too much.",
+      "de": "Soziale Medien reden zu viel.",
+      "fr": "Les réseaux sociaux parlent trop.",
+      "ar": "وسائل التواصل الاجتماعي تتحدث كثيراً.",
+      "ru": "Социальные сети болтают слишком много.",
+      "es": "Las redes sociales hablan demasiado."
+    }
+  },
+  {
+    "id": 37,
+    "mode": "social_trap",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Sana hakaret edeni rahatsız eden hakaret değil, hakarete verdiğin önemdir.",
+      "en": "It is not the insult that bothers you, but the importance you give to the insult.",
+      "de": "Es ist nicht die Beleidigung, die dich stört, sondern die Bedeutung, die du ihr beimisst.",
+      "fr": "Ce n'est pas l'insulte qui te dérange, mais l'importance que tu lui accordes.",
+      "ar": "ليست الإهانة ما يزعجك، بل الأهمية التي تعطيها للإهانة.",
+      "ru": "Тебя беспокоит не оскорбление, а важность, которую ты ему придаёшь.",
+      "es": "No es el insulto lo que te molesta, sino la importancia que le das al insulto."
+    },
+    "modernComment": {
+      "tr": "Yorumların seni üzebilmesi için onlara izin vermen gerekiyor.",
+      "en": "For comments to hurt you, you have to give them permission.",
+      "de": "Damit Kommentare dich verletzen können, musst du ihnen die Erlaubnis geben.",
+      "fr": "Pour que les commentaires te blessent, tu dois leur donner la permission.",
+      "ar": "لكي تؤذيك التعليقات، يجب أن تأذن لها بذلك.",
+      "ru": "Чтобы комментарии причиняли тебе боль, ты должен дать им разрешение.",
+      "es": "Para que los comentarios te duelan, tienes que darles permiso."
+    }
+  },
+  {
+    "id": 38,
+    "mode": "social_trap",
+    "author": "Herakleitos",
+    "text": {
+      "tr": "Her şey akar; hiçbir şey durağan değildir.",
+      "en": "Everything flows; nothing stands still.",
+      "de": "Alles fließt; nichts steht still.",
+      "fr": "Tout coule; rien ne reste immobile.",
+      "ar": "كل شيء يتدفق؛ لا شيء يقف ثابتاً.",
+      "ru": "Всё течёт; ничто не стоит на месте.",
+      "es": "Todo fluye; nada permanece quieto."
+    },
+    "modernComment": {
+      "tr": "Bugün viral olan şey yarın unutulur. Bunun için zaman harcıyor musun?",
+      "en": "What goes viral today is forgotten tomorrow. Are you spending time on this?",
+      "de": "Was heute viral geht, ist morgen vergessen. Verbringst du Zeit damit?",
+      "fr": "Ce qui devient viral aujourd'hui est oublié demain. Tu passes du temps là-dessus?",
+      "ar": "ما يصبح فيروسياً اليوم يُنسى غداً. هل تقضي وقتاً في ذلك؟",
+      "ru": "То, что завирусилось сегодня, забудут завтра. Ты тратишь на это время?",
+      "es": "Lo que se vuelve viral hoy se olvida mañana. ¿Estás gastando tiempo en esto?"
+    }
+  },
+  {
+    "id": 39,
+    "mode": "social_trap",
+    "author": "Seneca",
+    "text": {
+      "tr": "Büyük bir kalabalıkla vakit geçirdikten sonra daha az insan olarak dönersin.",
+      "en": "After spending time among crowds, you return home a lesser person.",
+      "de": "Nach einer Zeit in der Menge kehrt man als ein weniger vollständiger Mensch zurück.",
+      "fr": "Après avoir passé du temps dans la foule, on rentre chez soi diminué.",
+      "ar": "بعد قضاء الوقت بين الحشود، تعود أقل مما كنت.",
+      "ru": "После времени, проведённого в толпе, возвращаешься домой меньшим человеком.",
+      "es": "Después de pasar tiempo entre multitudes, regresas a casa como una persona menor."
+    },
+    "modernComment": {
+      "tr": "Her uzun scroll seansından sonra nasıl hissediyorsun?",
+      "en": "How do you feel after every long scroll session?",
+      "de": "Wie fühlst du dich nach jeder langen Scroll-Sitzung?",
+      "fr": "Comment te sens-tu après chaque longue session de défilement?",
+      "ar": "كيف تشعر بعد كل جلسة تصفح طويلة؟",
+      "ru": "Как ты себя чувствуешь после каждой долгой сессии скроллинга?",
+      "es": "¿Cómo te sientes después de cada larga sesión de desplazamiento?"
+    }
+  },
+  {
+    "id": 40,
+    "mode": "overload",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Büyük şeyler yapma; küçük şeyleri büyük bir dikkatle yap.",
+      "en": "Don't try to do great things; do small things with great attention.",
+      "de": "Versuche nicht, große Dinge zu tun; tue kleine Dinge mit großer Aufmerksamkeit.",
+      "fr": "N'essaie pas de faire de grandes choses; fais de petites choses avec une grande attention.",
+      "ar": "لا تحاول فعل أشياء عظيمة؛ افعل أشياء صغيرة باهتمام كبير.",
+      "ru": "Не пытайся делать великие вещи; делай малые вещи с великим вниманием.",
+      "es": "No intentes hacer cosas grandes; haz cosas pequeñas con gran atención."
+    },
+    "modernComment": {
+      "tr": "Dijital çağda en nadir şey: bir işi tamamlamak.",
+      "en": "In the digital age, the rarest thing: completing a task.",
+      "de": "Im digitalen Zeitalter das Seltenste: eine Aufgabe abzuschließen.",
+      "fr": "À l'ère numérique, la chose la plus rare: achever une tâche.",
+      "ar": "في العصر الرقمي، أندر شيء: إنجاز مهمة.",
+      "ru": "В цифровую эпоху самое редкое — завершить задачу.",
+      "es": "En la era digital, lo más raro: completar una tarea."
+    }
+  },
+  {
+    "id": 41,
+    "mode": "overload",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Kolaylaştırın, zorlaştırmayın.",
+      "en": "Make things easy, do not make them difficult.",
+      "de": "Macht es einfach, macht es nicht schwierig.",
+      "fr": "Facilitez les choses, ne les compliquez pas.",
+      "ar": "يسّروا ولا تعسّروا.",
+      "ru": "Облегчайте, не усложняйте.",
+      "es": "Faciliten las cosas, no las dificulten."
+    },
+    "modernComment": {
+      "tr": "Zihin dolduğunda en iyi çözüm genellikle en basit olanıdır.",
+      "en": "When your mind is full, the best solution is usually the simplest one.",
+      "de": "Wenn dein Kopf voll ist, ist die beste Lösung meistens die einfachste.",
+      "fr": "Quand ton esprit est saturé, la meilleure solution est généralement la plus simple.",
+      "ar": "عندما يمتلئ عقلك، عادةً ما يكون الحل الأفضل هو الأبسط.",
+      "ru": "Когда разум перегружен, лучшее решение обычно самое простое.",
+      "es": "Cuando tu mente está llena, la mejor solución suele ser la más simple."
+    }
+  },
+  {
+    "id": 42,
+    "mode": "overload",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Kanaatkâr ol ki insanların en şükredeni olasın.",
+      "en": "Be content, so that you may be the most grateful of people.",
+      "de": "Sei zufrieden, damit du der dankbarste aller Menschen sein kannst.",
+      "fr": "Sois content, afin d'être le plus reconnaissant des gens.",
+      "ar": "ارضَ بما قسم الله لك تكن أغنى الناس.",
+      "ru": "Будь доволен тем, что Аллах тебе определил, — и ты будешь богатейшим из людей.",
+      "es": "Sé contentado con lo que Alá te ha dado, y serás el más rico de las personas."
+    },
+    "modernComment": {
+      "tr": "İçerik tüketimi tatmin vermiyor; iştahı artırıyor.",
+      "en": "Content consumption doesn't satisfy; it increases appetite.",
+      "de": "Inhaltskonsum sättigt nicht; er steigert den Hunger.",
+      "fr": "La consommation de contenu ne satisfait pas; elle augmente l'appétit.",
+      "ar": "استهلاك المحتوى لا يُشبع؛ بل يزيد الشهية.",
+      "ru": "Потребление контента не насыщает — оно увеличивает аппетит.",
+      "es": "El consumo de contenido no satisface; aumenta el apetito."
+    }
+  },
+  {
+    "id": 43,
+    "mode": "overload",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Kendini çok şeye dağıtma. Bir şeyi gözlemle, bir şeyi yap.",
+      "en": "Do not scatter yourself over many things. Observe one thing, do one thing.",
+      "de": "Verzettle dich nicht in viele Dinge. Beobachte eine Sache, tu eine Sache.",
+      "fr": "Ne te disperse pas sur beaucoup de choses. Observe une chose, fais une chose.",
+      "ar": "لا تشتت نفسك على أشياء كثيرة. راقب شيئاً واحداً، افعل شيئاً واحداً.",
+      "ru": "Не разбрасывайся на многое. Наблюдай одну вещь, делай одну вещь.",
+      "es": "No te disperses en muchas cosas. Observa una cosa, haz una cosa."
+    },
+    "modernComment": {
+      "tr": "Sekiz sekmeyi aynı anda açık tutmak odak felcidir.",
+      "en": "Keeping eight tabs open at once is attention paralysis.",
+      "de": "Acht Tabs gleichzeitig offen zu haben ist Aufmerksamkeitslähmung.",
+      "fr": "Garder huit onglets ouverts en même temps, c'est une paralysie de l'attention.",
+      "ar": "إبقاء ثمانية تبويبات مفتوحة في وقت واحد هو شلل الانتباه.",
+      "ru": "Держать восемь вкладок открытыми одновременно — это паралич внимания.",
+      "es": "Tener ocho pestañas abiertas a la vez es una parálisis de atención."
+    }
+  },
+  {
+    "id": 44,
+    "mode": "overload",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "İnsanın acısının dörtte üçü, hafızasından gelir.",
+      "en": "Three-quarters of man's suffering comes from his memory.",
+      "de": "Drei Viertel des menschlichen Leidens kommen von seiner Erinnerung.",
+      "fr": "Les trois quarts de la souffrance humaine viennent de sa mémoire.",
+      "ar": "ثلاثة أرباع معاناة الإنسان تأتي من ذاكرته.",
+      "ru": "Три четверти страданий человека происходят от его памяти.",
+      "es": "Tres cuartas partes del sufrimiento del hombre provienen de su memoria."
+    },
+    "modernComment": {
+      "tr": "Dünün haberini, dünün tartışmasını tekrar tekrar düşünmek seni yoruyor.",
+      "en": "Thinking over and over about yesterday's news and arguments wears you out.",
+      "de": "Immer wieder über die gestrigen Nachrichten und Streitigkeiten nachzudenken erschöpft dich.",
+      "fr": "Repenser encore et encore aux nouvelles et disputes d'hier t'épuise.",
+      "ar": "التفكير مراراً في أخبار الأمس ونقاشاته يُنهكك.",
+      "ru": "Снова и снова думать о вчерашних новостях и спорах — это изматывает тебя.",
+      "es": "Pensar una y otra vez en las noticias y discusiones de ayer te agota."
+    }
+  },
+  {
+    "id": 45,
+    "mode": "overload",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Bugünü başka bir şeyin hazırlığı olarak değil, kendi başına tam bir gün olarak yaşa.",
+      "en": "Live today not as preparation for something else, but as a complete day in itself.",
+      "de": "Lebe heute nicht als Vorbereitung für etwas anderes, sondern als einen vollständigen Tag in sich.",
+      "fr": "Vis aujourd'hui non comme une préparation à autre chose, mais comme une journée complète en elle-même.",
+      "ar": "عش اليوم ليس كتحضير لشيء آخر، بل كيوم كامل في حد ذاته.",
+      "ru": "Живи сегодня не как подготовкой к чему-то другому, а как полноценным днём самим по себе.",
+      "es": "Vive hoy no como preparación para otra cosa, sino como un día completo en sí mismo."
+    },
+    "modernComment": {
+      "tr": "Yarını bekleyen bugünü kaybeder.",
+      "en": "He who waits for tomorrow loses today.",
+      "de": "Wer auf morgen wartet, verliert heute.",
+      "fr": "Celui qui attend demain perd aujourd'hui.",
+      "ar": "من ينتظر الغد يخسر اليوم.",
+      "ru": "Тот, кто ждёт завтра, теряет сегодня.",
+      "es": "El que espera el mañana pierde el hoy."
+    }
+  },
+  {
+    "id": 46,
+    "mode": "overload",
+    "author": "Seneca",
+    "text": {
+      "tr": "Her şeyi bilmek isteyen hiçbir şeyi öğrenemez.",
+      "en": "He who wants to know everything learns nothing.",
+      "de": "Wer alles wissen will, lernt nichts.",
+      "fr": "Celui qui veut tout savoir n'apprend rien.",
+      "ar": "من يريد أن يعرف كل شيء لا يتعلم شيئاً.",
+      "ru": "Тот, кто хочет знать всё, не учится ничему.",
+      "es": "El que quiere saberlo todo no aprende nada."
+    },
+    "modernComment": {
+      "tr": "Bugün 500 makale başlığı okudun. Kaçını bitirdin?",
+      "en": "You read 500 article headlines today. How many did you finish?",
+      "de": "Du hast heute 500 Artikelüberschriften gelesen. Wie viele hast du fertiggelesen?",
+      "fr": "Tu as lu 500 titres d'articles aujourd'hui. Combien en as-tu terminé?",
+      "ar": "قرأت 500 عنوان مقالة اليوم. كم أنهيت منها؟",
+      "ru": "Ты прочитал 500 заголовков статей сегодня. Сколько из них ты дочитал?",
+      "es": "Leíste 500 titulares de artículos hoy. ¿Cuántos terminaste?"
+    }
+  },
+  {
+    "id": 47,
+    "mode": "overload",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Şu an yaptığın işi, sanki hayatının son işiymiş gibi yap.",
+      "en": "Do what you are doing as if it were the last thing you would ever do.",
+      "de": "Tu das, was du tust, als wäre es das Letzte, was du je tun würdest.",
+      "fr": "Fais ce que tu fais comme si c'était la dernière chose que tu ferais jamais.",
+      "ar": "افعل ما تفعله كأنه آخر شيء ستفعله على الإطلاق.",
+      "ru": "Делай то, что делаешь, как будто это последнее, что ты когда-либо сделаешь.",
+      "es": "Haz lo que estás haciendo como si fuera lo último que harías jamás."
+    },
+    "modernComment": {
+      "tr": "Ama önce onu yapmak için zihnini boşaltman gerekiyor.",
+      "en": "But first you need to clear your mind to actually do it.",
+      "de": "Aber zuerst musst du deinen Geist leeren, um es wirklich zu tun.",
+      "fr": "Mais d'abord, tu dois vider ton esprit pour vraiment le faire.",
+      "ar": "لكن أولاً تحتاج إلى تفريغ عقلك لتفعله فعلاً.",
+      "ru": "Но сначала нужно очистить разум, чтобы действительно это сделать.",
+      "es": "Pero primero necesitas despejar tu mente para realmente hacerlo."
+    }
+  },
+  {
+    "id": 48,
+    "mode": "overload",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Kontrol edemediğin şeyleri bırak. Yalnızca kontrol edebildiklerine odaklan.",
+      "en": "Let go of what you cannot control. Focus only on what you can.",
+      "de": "Lass los, was du nicht kontrollieren kannst. Konzentriere dich nur auf das, was du kannst.",
+      "fr": "Lâche ce que tu ne peux pas contrôler. Concentre-toi uniquement sur ce que tu peux.",
+      "ar": "تخل عما لا تستطيع التحكم فيه. ركز فقط على ما يمكنك التحكم فيه.",
+      "ru": "Отпусти то, что не можешь контролировать. Сосредоточься только на том, что можешь.",
+      "es": "Suelta lo que no puedes controlar. Concéntrate solo en lo que puedes."
+    },
+    "modernComment": {
+      "tr": "O tartışmanın sonu senin elinde değil.",
+      "en": "The outcome of that argument is not in your hands.",
+      "de": "Das Ende dieses Streits liegt nicht in deinen Händen.",
+      "fr": "L'issue de cette dispute n'est pas entre tes mains.",
+      "ar": "نتيجة ذلك الجدال ليست في يدك.",
+      "ru": "Исход того спора — не в твоих руках.",
+      "es": "El resultado de esa discusión no está en tus manos."
+    }
+  },
+  {
+    "id": 49,
+    "mode": "overload",
+    "author": "Sezai Karakoç",
+    "text": {
+      "tr": "Aşırı umut, umutsuzluktur.",
+      "en": "Excessive hope is itself despair.",
+      "de": "Übermäßige Hoffnung ist Verzweiflung.",
+      "fr": "L'espoir excessif est désespoir.",
+      "ar": "الرجاءُ المُفرِطُ يأسٌ في حقيقته.",
+      "ru": "Чрезмерная надежда есть отчаяние.",
+      "es": "La esperanza excesiva es desesperación."
+    },
+    "modernComment": {
+      "tr": "Bir sonraki bildirimin seni mutlu edeceğini ummak da bir tür umutsuzluk.",
+      "en": "Hoping the next notification will make you happy is its own kind of despair.",
+      "de": "Zu hoffen, die nächste Benachrichtigung mache dich glücklich, ist eine eigene Form der Verzweiflung.",
+      "fr": "Espérer que la prochaine notification te rendra heureux est une forme de désespoir.",
+      "ar": "أن ترجوَ أن يُسعدَك الإشعارُ التالي هو نوعٌ من اليأس.",
+      "ru": "Надеяться, что следующее уведомление сделает тебя счастливым, — тоже своего рода отчаяние.",
+      "es": "Esperar que la próxima notificación te haga feliz es su propia forma de desesperación."
+    }
+  },
+  {
+    "id": 50,
+    "mode": "overload",
+    "author": "Seneca",
+    "text": {
+      "tr": "Zihin hijyeni de bir sağlık meselesidir: bilmek yetmez, uygulamak gerekir.",
+      "en": "Mental hygiene is also a matter of health: knowing isn't enough, you must practice.",
+      "de": "Mentale Hygiene ist auch eine Gesundheitsfrage: Wissen reicht nicht, man muss es praktizieren.",
+      "fr": "L'hygiène mentale est aussi une question de santé: savoir ne suffit pas, il faut pratiquer.",
+      "ar": "النظافة العقلية أيضاً مسألة صحة: المعرفة لا تكفي، يجب أن تمارسها.",
+      "ru": "Ментальная гигиена — тоже вопрос здоровья: знания недостаточно, нужно практиковать.",
+      "es": "La higiene mental también es una cuestión de salud: saber no basta, hay que practicarlo."
+    },
+    "modernComment": {
+      "tr": "Zihnini temizlemek de beden temizliği kadar önemli.",
+      "en": "Cleaning your mind is as important as cleaning your body.",
+      "de": "Deinen Geist zu reinigen ist genauso wichtig wie deinen Körper zu reinigen.",
+      "fr": "Nettoyer ton esprit est aussi important que nettoyer ton corps.",
+      "ar": "تنظيف عقلك لا يقل أهمية عن تنظيف جسدك.",
+      "ru": "Очищать разум так же важно, как очищать тело.",
+      "es": "Limpiar tu mente es tan importante como limpiar tu cuerpo."
+    }
+  },
+  {
+    "id": 51,
+    "mode": "overload",
+    "author": "Cemil Meriç",
+    "text": {
+      "tr": "Her aydınlığı yangın sanıp söndürmeye koşan zavallı insanlarım; karanlığa o kadar alışmışsınız ki yıldızlar bile rahatsız ediyor sizi.",
+      "en": "My poor people, who mistake every light for a fire and rush to put it out — you have grown so used to the dark that even the stars disturb you.",
+      "de": "Meine armen Menschen, die jedes Licht für ein Feuer halten und es zu löschen eilen — ihr habt euch so an die Dunkelheit gewöhnt, dass euch selbst die Sterne stören.",
+      "fr": "Mes pauvres gens, qui prenez chaque lumière pour un incendie et courez l'éteindre — vous êtes si habitués aux ténèbres que même les étoiles vous dérangent.",
+      "ar": "يا قومي المساكين، تحسبونَ كلَّ نورٍ حريقاً فتهرعونَ لإطفائه؛ ألِفتمُ الظلامَ حتى باتتِ النجومُ نفسُها تؤذيكم.",
+      "ru": "Мои бедные люди, что принимают всякий свет за пожар и спешат его погасить, — вы так привыкли к тьме, что даже звёзды вас тревожат.",
+      "es": "Mi pobre gente, que toma cada luz por un incendio y corre a apagarla — os habéis acostumbrado tanto a la oscuridad que hasta las estrellas os molestan."
+    },
+    "modernComment": {
+      "tr": "Gürültüye o kadar alıştın ki sessizlik sana tuhaf geliyor.",
+      "en": "You've grown so used to the noise that silence now feels strange to you.",
+      "de": "Du hast dich so an den Lärm gewöhnt, dass dir die Stille fremd vorkommt.",
+      "fr": "Tu t'es tellement habitué au bruit que le silence te paraît étrange.",
+      "ar": "ألِفتَ الضجيجَ حتى صار الصمتُ غريباً عليك.",
+      "ru": "Ты так привык к шуму, что тишина кажется тебе чужой.",
+      "es": "Te has acostumbrado tanto al ruido que el silencio ahora te resulta extraño."
+    }
+  },
+  {
+    "id": 52,
+    "mode": "overload",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Sahip olduklarını yeterli bulmayan, sahip olmak istediklerini de yeterli bulmaz.",
+      "en": "He who does not find what he has sufficient will not find what he desires sufficient either.",
+      "de": "Wer das, was er hat, nicht für ausreichend hält, wird auch das, was er sich wünscht, nicht für ausreichend halten.",
+      "fr": "Celui qui ne trouve pas ce qu'il a suffisant ne trouvera pas non plus ce qu'il désire suffisant.",
+      "ar": "من لا يجد ما لديه كافياً، لن يجد ما يرغب فيه كافياً أيضاً.",
+      "ru": "Тот, кто не считает достаточным то, что имеет, не найдёт достаточным и то, чего желает.",
+      "es": "El que no encuentra suficiente lo que tiene, tampoco encontrará suficiente lo que desea."
+    },
+    "modernComment": {
+      "tr": "Daha fazla içerik, daha fazla bilgi, daha fazla takipçi — hiçbiri yetmez.",
+      "en": "More content, more information, more followers — none of it is ever enough.",
+      "de": "Mehr Inhalte, mehr Informationen, mehr Follower — nichts davon reicht je.",
+      "fr": "Plus de contenu, plus d'informations, plus d'abonnés — rien de tout cela n'est jamais suffisant.",
+      "ar": "المزيد من المحتوى، والمعلومات، والمتابعين — لن يكفي أي من ذلك أبداً.",
+      "ru": "Больше контента, больше информации, больше подписчиков — ничего из этого никогда не бывает достаточно.",
+      "es": "Más contenido, más información, más seguidores — nada de eso es suficiente."
+    }
+  },
+  {
+    "id": 53,
+    "mode": "overload",
+    "author": "Sabahattin Ali",
+    "text": {
+      "tr": "İçimizdeki şeytan yok... İçimizdeki aciz var... Tembellik var... İradesizlik, bilgisizlik ve bunların hepsinden daha korkunç bir şey: hakikatleri görmekten kaçmak itiyadı var.",
+      "en": "There is no devil within us... There is only our own helplessness... our laziness... our lack of will, our ignorance, and something more frightening than all of these: the habit of fleeing from the truth.",
+      "de": "Es gibt keinen Teufel in uns... Es gibt nur unsere eigene Hilflosigkeit... unsere Faulheit... unseren fehlenden Willen, unsere Unwissenheit, und etwas, das schlimmer ist als all das: die Gewohnheit, vor der Wahrheit zu fliehen.",
+      "fr": "Il n'y a pas de démon en nous... Il n'y a que notre propre impuissance... notre paresse... notre manque de volonté, notre ignorance, et quelque chose de plus effrayant que tout cela: l'habitude de fuir la vérité.",
+      "ar": "لا شيطان بداخلنا... بل هناك عجزنا... كسلنا... ضعف إرادتنا، جهلنا، وأمر أشد رعباً من كل ذلك: عادة الهروب من الحقائق.",
+      "ru": "Внутри нас нет никакого дьявола... Есть лишь наше собственное бессилие... наша лень... наше безволие, наше невежество, и нечто более пугающее, чем всё это: привычка убегать от истины.",
+      "es": "No hay ningún demonio dentro de nosotros... Solo está nuestra propia impotencia... nuestra pereza... nuestra falta de voluntad, nuestra ignorancia, y algo más aterrador que todo eso: el hábito de huir de la verdad."
+    },
+    "modernComment": {
+      "tr": "'Algoritma beni içeri çekti' demek, kendi iradesizliğine bulduğun en rahat bahane.",
+      "en": "Saying 'the algorithm sucked me in' is just the most comfortable excuse you've found for your own lack of will.",
+      "de": "Zu sagen 'der Algorithmus hat mich reingezogen' ist nur die bequemste Ausrede, die du für deine eigene Willenlosigkeit gefunden hast.",
+      "fr": "Dire 'l'algorithme m'a aspiré' n'est que l'excuse la plus confortable que tu aies trouvée pour ton propre manque de volonté.",
+      "ar": "قول 'الخوارزمية جذبتني' ليس سوى أريح عذر وجدته لضعف إرادتك.",
+      "ru": "Сказать «алгоритм меня затянул» — это просто самое удобное оправдание, которое ты нашёл для собственного безволия.",
+      "es": "Decir 'el algoritmo me atrapó' es solo la excusa más cómoda que has encontrado para tu propia falta de voluntad."
+    }
+  },
+  {
+    "id": 54,
+    "mode": "overload",
+    "author": "İmam Gazali",
+    "text": {
+      "tr": "İnsanı en çok yoran şey, tamamlanmamış işlerin ağırlığıdır.",
+      "en": "What tires a person most is the weight of unfinished tasks.",
+      "de": "Was einen Menschen am meisten ermüdet, ist die Last unerledigter Aufgaben.",
+      "fr": "Ce qui fatigue le plus une personne, c'est le poids des tâches inachevées.",
+      "ar": "ما يُرهق الإنسان أكثر شيء هو ثقل المهام غير المنتهية.",
+      "ru": "Больше всего утомляет человека груз незавершённых дел.",
+      "es": "Lo que más cansa a una persona es el peso de las tareas inconclusas."
+    },
+    "modernComment": {
+      "tr": "Bitirmeden başlamanın maliyeti zihin kapasitesidir.",
+      "en": "The cost of starting without finishing is mental capacity.",
+      "de": "Die Kosten des Anfangs ohne Abschluss sind mentale Kapazität.",
+      "fr": "Le coût de commencer sans finir, c'est la capacité mentale.",
+      "ar": "تكلفة البدء دون الإنهاء هي الطاقة العقلية.",
+      "ru": "Цена начала без завершения — ментальная ёмкость.",
+      "es": "El costo de empezar sin terminar es la capacidad mental."
+    }
+  },
+  {
+    "id": 55,
+    "mode": "overload",
+    "author": "Konfüçyüs",
+    "text": {
+      "tr": "Öğrenip de düşünmezsen emeğin boşa gider; düşünüp de öğrenmezsen tehlikeye düşersin.",
+      "en": "Learning without thought is labour lost; thought without learning is perilous.",
+      "de": "Lernen ohne Nachdenken ist verlorene Mühe; Nachdenken ohne Lernen ist gefährlich.",
+      "fr": "Apprendre sans réfléchir est un effort perdu; réfléchir sans apprendre est périlleux.",
+      "ar": "التعلّم بلا تفكّر جهدٌ ضائع، والتفكّر بلا تعلّم خطر.",
+      "ru": "Учение без размышления — потерянный труд; размышление без учения — опасно.",
+      "es": "Aprender sin reflexionar es esfuerzo perdido; reflexionar sin aprender es peligroso."
+    },
+    "modernComment": {
+      "tr": "Günde yüzlerce başlık okuyup hiçbirini düşünmemek, hiç okumamaktan farksız.",
+      "en": "Reading hundreds of headlines a day without thinking about any of them is no different from reading none.",
+      "de": "Hunderte Überschriften am Tag zu lesen, ohne über eine einzige nachzudenken, unterscheidet sich nicht davon, keine zu lesen.",
+      "fr": "Lire des centaines de titres par jour sans jamais y réfléchir ne diffère pas de n'en lire aucun.",
+      "ar": "قراءة مئات العناوين يومياً دون التفكر في أيٍّ منها لا تختلف عن عدم قراءة شيء.",
+      "ru": "Читать сотни заголовков в день, ни над одним не задумываясь, — то же самое, что не читать вовсе.",
+      "es": "Leer cientos de titulares al día sin reflexionar sobre ninguno no es diferente de no leer ninguno."
+    }
+  },
+  {
+    "id": 56,
+    "mode": "overload",
+    "author": "Nurettin Topçu",
+    "text": {
+      "tr": "İzdırapsız ne hareket doğar, ne de gerçek düşünce.",
+      "en": "Without suffering, neither true action nor true thought can be born.",
+      "de": "Ohne Leid kann weder wahres Handeln noch wahres Denken entstehen.",
+      "fr": "Sans souffrance, ni l'action véritable ni la pensée véritable ne peuvent naître.",
+      "ar": "بلا معاناةٍ لا تُولَدُ حركةٌ ولا فكرٌ حقيقي.",
+      "ru": "Без страдания не рождается ни истинное действие, ни истинная мысль.",
+      "es": "Sin sufrimiento no puede nacer ni la acción verdadera ni el pensamiento verdadero."
+    },
+    "modernComment": {
+      "tr": "Scroll, düşünmenin verdiği o zahmetten kaçıştır. Kaçma.",
+      "en": "Scrolling is an escape from the labor of thinking. Don't flee it.",
+      "de": "Scrollen ist eine Flucht vor der Mühe des Denkens. Flieh nicht.",
+      "fr": "Faire défiler, c'est fuir l'effort de penser. Ne fuis pas.",
+      "ar": "التمريرُ هروبٌ من مشقّةِ التفكير. لا تهرب.",
+      "ru": "Скроллинг — бегство от труда мышления. Не беги.",
+      "es": "Desplazarse es huir del esfuerzo de pensar. No huyas."
+    }
+  },
+  {
+    "id": 57,
+    "mode": "overload",
+    "author": "Yahya Kemal Beyatlı",
+    "text": {
+      "tr": "Bildim nedir ufuktaki sonsuzluğun tadı!",
+      "en": "I learned then what the infinite tastes like, out there on the horizon!",
+      "de": "Da erfuhr ich, wie die Unendlichkeit am Horizont schmeckt!",
+      "fr": "J'ai alors appris ce qu'est le goût de l'infini, là-bas à l'horizon!",
+      "ar": "عندها عرفتُ طعمَ اللانهاية هناك عند الأفق!",
+      "ru": "Тогда я узнал, каков на вкус бескрайний простор горизонта!",
+      "es": "Entonces supe a qué sabe el infinito, allá en el horizonte!"
+    },
+    "modernComment": {
+      "tr": "Zihnin ufka değil, dört köşe bir ekrana kilitli. Sonsuzluğun tadına bakmak için önce onu bırakman gerekiyor.",
+      "en": "Your mind is locked onto a four-cornered screen, not the horizon. To taste infinity, you first have to put it down.",
+      "de": "Dein Geist ist nicht auf den Horizont fixiert, sondern auf einen viereckigen Bildschirm. Um die Unendlichkeit zu schmecken, musst du ihn erst weglegen.",
+      "fr": "Ton esprit n'est pas fixé sur l'horizon, mais sur un écran à quatre coins. Pour goûter l'infini, tu dois d'abord le poser.",
+      "ar": "عقلك ليس مثبتاً على الأفق، بل على شاشة ذات أربع زوايا. لتتذوق اللانهاية عليك أولاً أن تضعها جانباً.",
+      "ru": "Твой ум прикован не к горизонту, а к четырёхугольному экрану. Чтобы ощутить вкус бесконечности, сначала нужно его отложить.",
+      "es": "Tu mente está fija en una pantalla de cuatro esquinas, no en el horizonte. Para probar el infinito, primero tienes que soltarla."
+    }
+  },
+  {
+    "id": 58,
+    "mode": "overload",
+    "author": "Nurettin Topçu",
+    "text": {
+      "tr": "İnsanı büyük yapan, düşüncesidir.",
+      "en": "What makes a person great is their thought.",
+      "de": "Was den Menschen groß macht, ist sein Denken.",
+      "fr": "Ce qui rend l'homme grand, c'est sa pensée.",
+      "ar": "ما يجعلُ الإنسانَ عظيماً هو فِكرُه.",
+      "ru": "Великим человека делает его мысль.",
+      "es": "Lo que hace grande al hombre es su pensamiento."
+    },
+    "modernComment": {
+      "tr": "Tükettiğin değil, ürettiğin düşünce seni sen yapar.",
+      "en": "It's not the thought you consume but the thought you produce that makes you who you are.",
+      "de": "Nicht der Gedanke, den du konsumierst, sondern den du hervorbringst, macht dich aus.",
+      "fr": "Ce n'est pas la pensée que tu consommes, mais celle que tu produis qui te définit.",
+      "ar": "ليس الفكرُ الذي تستهلكه، بل الذي تُنتجه هو ما يصنعك.",
+      "ru": "Тебя определяет не мысль, которую ты потребляешь, а та, что ты рождаешь.",
+      "es": "No es el pensamiento que consumes, sino el que produces lo que te hace quien eres."
+    }
+  },
+  {
+    "id": 59,
+    "mode": "overload",
+    "author": "Yunus Emre",
+    "text": {
+      "tr": "Bir ben vardır bende, benden içeru.",
+      "en": "There is a self within me, deeper than myself.",
+      "de": "Es gibt ein Selbst in mir, tiefer als ich selbst.",
+      "fr": "Il y a un moi en moi, plus profond que moi-même.",
+      "ar": "في داخلي ذات، أعمق مني.",
+      "ru": "Во мне есть «я», глубже меня самого.",
+      "es": "Hay un yo en mí, más profundo que yo mismo."
+    },
+    "modernComment": {
+      "tr": "Bütün o gürültünün altında hâlâ sen varsın. O sesi duyabiliyor musun?",
+      "en": "Beneath all that noise, you are still there. Can you hear that voice?",
+      "de": "Unter all dem Lärm bist du noch immer da. Kannst du diese Stimme hören?",
+      "fr": "Sous tout ce bruit, tu es toujours là. Peux-tu entendre cette voix?",
+      "ar": "تحت كل ذلك الضجيج، لا تزال هنا. هل تسمع تلك الصوت؟",
+      "ru": "Под всем этим шумом ты всё ещё здесь. Ты слышишь этот голос?",
+      "es": "Bajo todo ese ruido, sigues estando ahí. ¿Puedes escuchar esa voz?"
+    }
+  },
+  {
+    "id": 60,
+    "mode": "overload",
+    "author": "Herakleitos",
+    "text": {
+      "tr": "Bilgelik tek bir şeyi bilmektir: her şeyi yöneten düşüncedir.",
+      "en": "Wisdom is one thing: to know the thought by which all things are steered.",
+      "de": "Weisheit ist eine Sache: den Gedanken zu kennen, der alle Dinge lenkt.",
+      "fr": "La sagesse est une seule chose: connaître la pensée par laquelle tout est dirigé.",
+      "ar": "الحكمة شيء واحد: معرفة الفكر الذي يوجّه كل الأشياء.",
+      "ru": "Мудрость — это одно: знать мысль, которая всем управляет.",
+      "es": "La sabiduría es una sola cosa: conocer el pensamiento por el cual todo es dirigido."
+    },
+    "modernComment": {
+      "tr": "Bin parça bilgi yerine bir derin anlayış daha değerlidir.",
+      "en": "One deep understanding is worth more than a thousand pieces of information.",
+      "de": "Ein tiefes Verständnis ist mehr wert als tausend Informationsstücke.",
+      "fr": "Une compréhension profonde vaut plus que mille informations.",
+      "ar": "فهم عميق واحد يساوي أكثر من ألف معلومة.",
+      "ru": "Одно глубокое понимание стоит больше тысячи фрагментов информации.",
+      "es": "Un entendimiento profundo vale más que mil piezas de información."
+    }
+  },
+  {
+    "id": 61,
+    "mode": "overload",
+    "author": "Mehmet Akif Ersoy",
+    "text": {
+      "tr": "Nazariyâta boğulmakla geçen ömre yazık; / Amelî kıymetidir kıymeti ilmin artık.",
+      "en": "Pity the life drowned in mere theory; / The worth of knowledge now lies in the deed.",
+      "de": "Schade um ein Leben, das in bloßer Theorie ertrinkt; / Der Wert des Wissens liegt nun in der Tat.",
+      "fr": "Quel gâchis qu'une vie noyée dans la seule théorie; / La valeur du savoir réside désormais dans l'acte.",
+      "ar": "يا خسارةَ عُمرٍ يَغرقُ في النظرياتِ وحدها؛ / فقيمةُ العلمِ اليومَ في العملِ به.",
+      "ru": "Жаль жизни, утонувшей в одной теории; / Цена знания ныне — в деле.",
+      "es": "Lástima de la vida ahogada en pura teoría; / El valor del saber está ahora en el acto."
+    },
+    "modernComment": {
+      "tr": "Bilgi biriktirmek marifet değil; biriktirdiğini hayata geçirmek marifet.",
+      "en": "Hoarding information is no skill; the skill is putting it into life.",
+      "de": "Wissen anzuhäufen ist keine Kunst; die Kunst ist, es ins Leben umzusetzen.",
+      "fr": "Accumuler de l'information n'est pas un mérite; le mérite est de la mettre en pratique.",
+      "ar": "تكديسُ المعلوماتِ ليس مهارة؛ المهارةُ أن تُحوّلها إلى عمل.",
+      "ru": "Копить информацию — не умение; умение — претворять её в жизнь.",
+      "es": "Acumular información no es una virtud; la virtud es llevarla a la vida."
+    }
+  },
+  {
+    "id": 62,
+    "mode": "overload",
+    "author": "Herakleitos",
+    "text": {
+      "tr": "İki kişi aynı ırmakta yıkanamaz.",
+      "en": "No man ever steps in the same river twice.",
+      "de": "Man kann nicht zweimal in denselben Fluss steigen.",
+      "fr": "On ne peut pas entrer deux fois dans le même fleuve.",
+      "ar": "لا يمكن لأحد أن يدخل نفس النهر مرتين.",
+      "ru": "Нельзя дважды войти в одну и ту же реку.",
+      "es": "Nadie puede entrar dos veces en el mismo río."
+    },
+    "modernComment": {
+      "tr": "Bir sonraki düşünceye geçmeden önce bu anı tamamla.",
+      "en": "Complete this moment before moving to the next thought.",
+      "de": "Vollende diesen Moment, bevor du zum nächsten Gedanken übergehst.",
+      "fr": "Complète ce moment avant de passer à la prochaine pensée.",
+      "ar": "أكمل هذه اللحظة قبل الانتقال إلى الفكرة التالية.",
+      "ru": "Заверши этот момент, прежде чем переходить к следующей мысли.",
+      "es": "Completa este momento antes de pasar al siguiente pensamiento."
+    }
+  },
+  {
+    "id": 63,
+    "mode": "overload",
+    "author": "Teoman Duralı",
+    "text": {
+      "tr": "İnsanı eşsiz, biricik kılan, merak edip soruyor olmasıdır.",
+      "en": "What makes a human being unique, unlike any other, is that he wonders and asks questions.",
+      "de": "Was den Menschen einzigartig macht, ist, dass er sich wundert und Fragen stellt.",
+      "fr": "Ce qui rend l'être humain unique, c'est qu'il s'interroge et pose des questions.",
+      "ar": "ما يجعل الإنسان فريداً لا مثيل له هو أنه يتعجّب ويسأل.",
+      "ru": "Что делает человека уникальным и неповторимым — так это то, что он удивляется и задаёт вопросы.",
+      "es": "Lo que hace único al ser humano, sin igual, es que se maravilla y hace preguntas."
+    },
+    "modernComment": {
+      "tr": "Algoritma sana zaten cevaplanmış şeyler gösteriyor. Peki en son ne zaman gerçek bir soru sordun?",
+      "en": "The algorithm keeps showing you things already answered for you. So when did you last ask a real question?",
+      "de": "Der Algorithmus zeigt dir ständig Dinge, die bereits für dich beantwortet wurden. Wann hast du also zuletzt eine echte Frage gestellt?",
+      "fr": "L'algorithme te montre sans cesse des choses déjà répondues pour toi. Alors, quand as-tu posé une vraie question pour la dernière fois?",
+      "ar": "الخوارزمية تعرض عليك باستمرار أشياء أُجيب عنها بالفعل. فمتى كانت آخر مرة طرحت فيها سؤالاً حقيقياً؟",
+      "ru": "Алгоритм постоянно показывает тебе вещи, на которые уже дан ответ. Когда ты в последний раз задавал настоящий вопрос?",
+      "es": "El algoritmo no deja de mostrarte cosas que ya tienen respuesta. Entonces, ¿cuándo fue la última vez que hiciste una pregunta de verdad?"
+    }
+  },
+  {
+    "id": 64,
+    "mode": "overload",
+    "author": "Herakleitos",
+    "text": {
+      "tr": "Çoğu insan uyurken yaşar gibi hareket eder.",
+      "en": "Most men live as though they are sleepwalking.",
+      "de": "Die meisten Menschen leben, als würden sie schlafwandeln.",
+      "fr": "La plupart des gens vivent comme des somnambules.",
+      "ar": "معظم الناس يعيشون كأنهم يمشون في نومهم.",
+      "ru": "Большинство людей живут, как во сне.",
+      "es": "La mayoría de los hombres viven como si estuvieran sonámbulos."
+    },
+    "modernComment": {
+      "tr": "Scroll yaparken bilinçli misin, yoksa uyurken yürüyen biri gibi mi?",
+      "en": "While scrolling, are you conscious, or like someone walking in their sleep?",
+      "de": "Bist du beim Scrollen bei Bewusstsein, oder wie jemand, der im Schlaf läuft?",
+      "fr": "En faisant défiler, es-tu conscient, ou comme quelqu'un qui marche dans son sommeil?",
+      "ar": "أثناء التمرير، هل أنت واعٍ، أم مثل شخص يمشي في نومه؟",
+      "ru": "Когда скроллишь, ты осознан — или как лунатик?",
+      "es": "Al desplazarte, ¿eres consciente, o como alguien que camina dormido?"
+    }
+  },
+  {
+    "id": 65,
+    "mode": "overload",
+    "author": "Hz. Ali",
+    "text": {
+      "tr": "Aklın meyveleri sabır, bilginin meyveleri alçakgönüllülüktür.",
+      "en": "The fruits of reason are patience; the fruits of knowledge are humility.",
+      "de": "Die Früchte der Vernunft sind Geduld; die Früchte des Wissens sind Demut.",
+      "fr": "Les fruits de la raison sont la patience; les fruits du savoir sont l'humilité.",
+      "ar": "ثمرة العقل الصبر، وثمرة العلم التواضع.",
+      "ru": "Плоды разума — терпение; плоды знания — смирение.",
+      "es": "Los frutos de la razón son la paciencia; los frutos del conocimiento son la humildad."
+    },
+    "modernComment": {
+      "tr": "Çok okuyan mı, çok düşünen mi daha değerlidir?",
+      "en": "Who is more valuable — one who reads a lot, or one who thinks deeply?",
+      "de": "Wer ist wertvoller — jemand, der viel liest, oder jemand, der tief denkt?",
+      "fr": "Qui est le plus précieux — celui qui lit beaucoup, ou celui qui réfléchit profondément?",
+      "ar": "من هو أكثر قيمة — من يقرأ كثيراً، أم من يفكر بعمق؟",
+      "ru": "Кто ценнее — тот, кто много читает, или тот, кто глубоко думает?",
+      "es": "¿Quién es más valioso — el que lee mucho, o el que piensa profundamente?"
+    }
+  },
+  {
+    "id": 66,
+    "mode": "overload",
+    "author": "Hadis",
+    "text": {
+      "tr": "Güçlü kişi güreşte yenilmeyen değil; öfke anında kendini tutabilen kişidir.",
+      "en": "The strong person is not the one who can wrestle; the strong person is the one who controls himself when angry.",
+      "de": "Der Starke ist nicht derjenige, der ringen kann; der Starke ist derjenige, der sich im Zorn beherrscht.",
+      "fr": "La personne forte n'est pas celle qui peut lutter; la personne forte est celle qui se contrôle en colère.",
+      "ar": "ليس الشديد بالصُّرَعة، إنما الشديد الذي يملك نفسه عند الغضب.",
+      "ru": "Силён не тот, кто побеждает в борьбе; силён тот, кто сдерживает себя в гневе.",
+      "es": "La persona fuerte no es la que puede luchar; la persona fuerte es la que se controla cuando está enojada."
+    },
+    "modernComment": {
+      "tr": "Online tartışmada öfkeyle cevap vermek zayıflıktır, güç değil.",
+      "en": "Responding to online arguments with anger is weakness, not strength.",
+      "de": "Mit Wut auf Online-Diskussionen zu antworten ist Schwäche, keine Stärke.",
+      "fr": "Répondre avec colère aux disputes en ligne est une faiblesse, pas une force.",
+      "ar": "الرد بغضب في النقاشات عبر الإنترنت ضعف، وليس قوة.",
+      "ru": "Отвечать злобой на онлайн-споры — это слабость, а не сила.",
+      "es": "Responder con ira a las discusiones en línea es debilidad, no fortaleza."
+    }
+  },
+  {
+    "id": 67,
+    "mode": "overload",
+    "author": "İbn Kayyim el-Cevziyye",
+    "text": {
+      "tr": "Kalbin hastalıklarının başında gereğinden fazla yemek, gereğinden fazla uyumak ve gereğinden fazla konuşmak gelir.",
+      "en": "Among the greatest diseases of the heart are eating too much, sleeping too much, and talking too much.",
+      "de": "Zu den größten Krankheiten des Herzens gehören zu viel Essen, zu viel Schlafen und zu viel Reden.",
+      "fr": "Parmi les plus grandes maladies du cœur figurent trop manger, trop dormir et trop parler.",
+      "ar": "من أمراض القلب الأكبر: كثرة الأكل، وكثرة النوم، وكثرة الكلام.",
+      "ru": "Среди главных болезней сердца — чрезмерная еда, чрезмерный сон и чрезмерные разговоры.",
+      "es": "Entre las mayores enfermedades del corazón están comer demasiado, dormir demasiado y hablar demasiado."
+    },
+    "modernComment": {
+      "tr": "Ve gereğinden fazla içerik tüketmek.",
+      "en": "And consuming too much content.",
+      "de": "Und zu viel Inhalte konsumieren.",
+      "fr": "Et consommer trop de contenu.",
+      "ar": "وكثرة استهلاك المحتوى.",
+      "ru": "И чрезмерное потребление контента.",
+      "es": "Y consumir demasiado contenido."
+    }
+  },
+  {
+    "id": 68,
+    "mode": "overload",
+    "author": "İmam Gazali",
+    "text": {
+      "tr": "Tefekkür, kalbin hayatıdır. Tefekkürü terk eden kalp ölüdür.",
+      "en": "Contemplation is the life of the heart. A heart that abandons contemplation is dead.",
+      "de": "Kontemplation ist das Leben des Herzens. Ein Herz, das die Kontemplation aufgibt, ist tot.",
+      "fr": "La contemplation est la vie du cœur. Un cœur qui abandonne la contemplation est mort.",
+      "ar": "التفكر حياة القلب. والقلب الذي يتخلى عن التفكر ميت.",
+      "ru": "Размышление — жизнь сердца. Сердце, отказавшееся от размышления, мертво.",
+      "es": "La contemplación es la vida del corazón. Un corazón que abandona la contemplación está muerto."
+    },
+    "modernComment": {
+      "tr": "Scroll yapmak düşünmek değil.",
+      "en": "Scrolling is not thinking.",
+      "de": "Scrollen ist kein Denken.",
+      "fr": "Faire défiler n'est pas réfléchir.",
+      "ar": "التمرير ليس تفكيراً.",
+      "ru": "Скроллинг — это не мышление.",
+      "es": "Desplazarse no es pensar."
+    }
+  },
+  {
+    "id": 69,
+    "mode": "overload",
+    "author": "İbn Kayyim el-Cevziyye",
+    "text": {
+      "tr": "Vaktini boşa harcamak ölümden daha kötüdür; çünkü ölüm seni dünyadan ayırır, boşa harcanan vakit ise seni Allah'tan.",
+      "en": "Wasting your time is worse than death; for death separates you from this world, while wasted time separates you from Allah.",
+      "de": "Deine Zeit zu verschwenden ist schlimmer als der Tod; denn der Tod trennt dich von dieser Welt, während verschwendete Zeit dich von Allah trennt.",
+      "fr": "Gaspiller ton temps est pire que la mort; car la mort te sépare de ce monde, tandis que le temps gaspillé te sépare d'Allah.",
+      "ar": "إضاعة الوقت أشد من الموت؛ لأن الموت يقطعك عن الدنيا، وإضاعة الوقت تقطعك عن الله.",
+      "ru": "Тратить время впустую хуже смерти; ибо смерть отделяет тебя от этого мира, а потраченное впустую время — от Аллаха.",
+      "es": "Desperdiciar tu tiempo es peor que la muerte; pues la muerte te separa de este mundo, mientras que el tiempo desperdiciado te separa de Alá."
+    },
+    "modernComment": {
+      "tr": "Bugün kaç saat ekrana baktın?",
+      "en": "How many hours did you spend looking at a screen today?",
+      "de": "Wie viele Stunden hast du heute auf einen Bildschirm gestarrt?",
+      "fr": "Combien d'heures as-tu passé à regarder un écran aujourd'hui?",
+      "ar": "كم ساعة أمضيت تنظر إلى الشاشة اليوم؟",
+      "ru": "Сколько часов сегодня ты провёл, глядя в экран?",
+      "es": "¿Cuántas horas pasaste mirando una pantalla hoy?"
+    }
+  },
+  {
+    "id": 70,
+    "mode": "overload",
+    "author": "İbn Haldun",
+    "text": {
+      "tr": "Nefsi bolluğa rağbet ettirirsen bolluk ister; az kanaate alıştırsan aza kanaat eder.",
+      "en": "Accustom the soul to abundance, and it will crave abundance; accustom it to contentment with little, and it will be content with little.",
+      "de": "Gewöhnt man die Seele an Überfluss, verlangt sie nach Überfluss; gewöhnt man sie an Genügsamkeit, begnügt sie sich mit wenigem.",
+      "fr": "Si tu habitues l'âme à l'abondance, elle réclamera l'abondance; si tu l'habitues à se contenter de peu, elle se contentera de peu.",
+      "ar": "إذا عوّدتَ النفس الرغبةَ في الوفرة رغبت في الوفرة، وإذا عوّدتها القناعة بالقليل قنعت بالقليل.",
+      "ru": "Если приучить душу к изобилию, она будет жаждать изобилия; если приучить её довольствоваться малым, она удовольствуется малым.",
+      "es": "Si acostumbras al alma a la abundancia, ansiará abundancia; si la acostumbras a contentarse con poco, se contentará con poco."
+    },
+    "modernComment": {
+      "tr": "Zihnini sürekli bildirimle beslersen bildirim ister. Sessizliğe alıştırırsan sessizliğe kanaat eder.",
+      "en": "Feed your mind constant notifications and it will crave notifications. Accustom it to silence, and it will settle for silence.",
+      "de": "Fütterst du deinen Geist ständig mit Benachrichtigungen, verlangt er nach Benachrichtigungen. Gewöhnst du ihn an Stille, begnügt er sich mit Stille.",
+      "fr": "Nourris ton esprit de notifications constantes et il en réclamera. Habitue-le au silence, et il s'en contentera.",
+      "ar": "إذا غذّيت عقلك بالإشعارات المستمرة، طلب المزيد منها. وإذا عوّدته على الصمت، اكتفى بالصمت.",
+      "ru": "Питай свой ум постоянными уведомлениями — и он будет их требовать. Приучи его к тишине — и он удовольствуется тишиной.",
+      "es": "Alimenta tu mente con notificaciones constantes y las exigirá. Acostúmbrala al silencio, y se conformará con el silencio."
+    }
+  },
+  {
+    "id": 71,
+    "mode": "overload",
+    "author": "Irvin Yalom",
+    "text": {
+      "tr": "Kararlar birçok nedenden ötürü zordur; bu nedenlerden bazıları varoluşun tam köküne kadar iner.",
+      "en": "Decisions are difficult for many reasons, some reaching down into the very socket of being.",
+      "de": "Entscheidungen sind aus vielen Gründen schwierig, manche reichen bis in die Wurzel des Seins selbst.",
+      "fr": "Les décisions sont difficiles pour de nombreuses raisons, certaines plongeant jusqu'à la racine même de l'être.",
+      "ar": "القرارات صعبة لأسباب كثيرة، بعضها يمتد إلى جذر الوجود ذاته.",
+      "ru": "Решения трудны по многим причинам, некоторые из них уходят корнями в самую основу бытия.",
+      "es": "Las decisiones son difíciles por muchas razones, algunas de las cuales llegan hasta la misma raíz del ser."
+    },
+    "modernComment": {
+      "tr": "Hangi videoyu izleyeceğine karar veremiyorsun çünkü önünde bin seçenek var. Bu özgürlük değil, yüktür.",
+      "en": "You can't decide which video to watch because a thousand options sit in front of you. That's not freedom — it's weight.",
+      "de": "Du kannst dich nicht entscheiden, welches Video du schauen sollst, weil tausend Optionen vor dir liegen. Das ist keine Freiheit — das ist Last.",
+      "fr": "Tu n'arrives pas à décider quelle vidéo regarder parce que mille options s'offrent à toi. Ce n'est pas la liberté — c'est un poids.",
+      "ar": "لا تستطيع أن تقرر أي فيديو تشاهد لأن أمامك ألف خيار. هذا ليس حرية، بل عبء.",
+      "ru": "Ты не можешь решить, какое видео смотреть, потому что перед тобой тысяча вариантов. Это не свобода — это груз.",
+      "es": "No puedes decidir qué video ver porque tienes mil opciones frente a ti. Eso no es libertad, es una carga."
+    }
+  },
+  {
+    "id": 72,
+    "mode": "overload",
+    "author": "Engin Geçtan",
+    "text": {
+      "tr": "İnsan bir zaman tüketicisidir. Üstelik bize ayrılan bu zaman oldukça sınırlıdır da. Ama yine de çoğumuz yapmak istediklerimizi sonsuza dek zamanımız varmışçasına erteleriz.",
+      "en": "Man is a consumer of time. Moreover, the time allotted to us is quite limited. Yet most of us still postpone what we want to do, as if we had time forever.",
+      "de": "Der Mensch ist ein Zeitverbraucher. Zudem ist die uns zugeteilte Zeit ziemlich begrenzt. Dennoch verschieben die meisten von uns, was sie tun wollen, als hätten wir ewig Zeit.",
+      "fr": "L'homme est un consommateur de temps. De plus, le temps qui nous est imparti est assez limité. Pourtant, la plupart d'entre nous reportons ce que nous voulons faire, comme si nous avions tout le temps du monde.",
+      "ar": "الإنسان مستهلك للوقت. علاوة على ذلك، فإن الوقت المخصص لنا محدود جدًا. ومع ذلك، فإن معظمنا يؤجل ما يريد فعله وكأن لديه وقتًا إلى الأبد.",
+      "ru": "Человек — потребитель времени. Более того, отведённого нам времени не так уж много. И всё же большинство из нас откладывает то, что хочет сделать, будто у нас есть вечность.",
+      "es": "El ser humano es un consumidor de tiempo. Además, el tiempo que se nos ha asignado es bastante limitado. Sin embargo, la mayoría posponemos lo que queremos hacer, como si tuviéramos tiempo para siempre."
+    },
+    "modernComment": {
+      "tr": "Şimdi kaydırdığın her feed, bir daha geri gelmeyecek dakikaların içinden geçiyor.",
+      "en": "Every feed you scroll through right now is passing through minutes that will never come back.",
+      "de": "Jeder Feed, durch den du gerade scrollst, verstreicht in Minuten, die nie wiederkommen.",
+      "fr": "Chaque fil que tu fais défiler en ce moment passe par des minutes qui ne reviendront jamais.",
+      "ar": "كل صفحة تتصفحها الآن تمر عبر دقائق لن تعود أبدًا.",
+      "ru": "Каждая лента, которую ты сейчас листаешь, проходит сквозь минуты, которые никогда не вернутся.",
+      "es": "Cada feed que desplazas ahora mismo pasa a través de minutos que nunca volverán."
+    }
+  },
+  {
+    "id": 73,
+    "mode": "overload",
+    "author": "Kur'an-ı Kerim",
+    "text": {
+      "tr": "Bir toplum kendini değiştirmedikçe, Allah onların durumunu değiştirmez.",
+      "en": "Allah does not change the condition of a people until they change what is within themselves.",
+      "de": "Allah ändert nicht den Zustand eines Volkes, bis sie das ändern, was in ihnen ist.",
+      "fr": "Allah ne change pas la condition d'un peuple jusqu'à ce qu'ils changent ce qui est en eux-mêmes.",
+      "ar": "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ.",
+      "ru": "Воистину, Аллах не меняет положения людей, пока они сами не изменят того, что в них.",
+      "es": "Alá no cambia la condición de un pueblo hasta que ellos cambian lo que hay en sí mismos."
+    },
+    "modernComment": {
+      "tr": "Dışarıyı değiştirmeye çalışmayı bırak; içeriden başla.",
+      "en": "Stop trying to change the outside; start from within.",
+      "de": "Hör auf, das Äußere zu ändern; fang von innen an.",
+      "fr": "Arrête d'essayer de changer l'extérieur; commence par l'intérieur.",
+      "ar": "توقف عن محاولة تغيير الخارج؛ ابدأ من الداخل.",
+      "ru": "Перестань пытаться изменить внешнее; начни с внутреннего.",
+      "es": "Deja de intentar cambiar lo exterior; empieza desde dentro."
+    }
+  },
+  {
+    "id": 74,
+    "mode": "overload",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "Sıradan insan zamanını nasıl harcayacağını düşünür; zeki insan onu nasıl kullanacağını.",
+      "en": "Ordinary people think about how to spend their time; a person of intelligence thinks about how to use it.",
+      "de": "Der gewöhnliche Mensch denkt darüber nach, wie er seine Zeit verbringen soll; der kluge Mensch darüber, wie er sie nutzt.",
+      "fr": "L'homme ordinaire pense à comment passer son temps; l'homme intelligent pense à comment l'utiliser.",
+      "ar": "الإنسان العادي يفكر في كيفية قضاء وقته؛ والشخص الذكي يفكر في كيفية استخدامه.",
+      "ru": "Обычные люди думают, как провести время; умный человек думает, как его использовать.",
+      "es": "La gente ordinaria piensa en cómo pasar el tiempo; una persona inteligente piensa en cómo usarlo."
+    },
+    "modernComment": {
+      "tr": "Şu an hangi taraftasın?",
+      "en": "Which side are you on right now?",
+      "de": "Auf welcher Seite bist du gerade?",
+      "fr": "De quel côté es-tu en ce moment?",
+      "ar": "على أي جانب أنت الآن؟",
+      "ru": "На какой стороне ты сейчас?",
+      "es": "¿En qué lado estás ahora mismo?"
+    }
+  },
+  {
+    "id": 75,
+    "mode": "overload",
+    "author": "Seneca",
+    "text": {
+      "tr": "Hepsini yapmaya çalışan hiçbirini yapamaz.",
+      "en": "He who tries to do everything accomplishes nothing.",
+      "de": "Wer alles zu tun versucht, schafft nichts.",
+      "fr": "Celui qui essaie de tout faire n'accomplit rien.",
+      "ar": "من يحاول فعل كل شيء لا يُنجز شيئاً.",
+      "ru": "Тот, кто пытается сделать всё, не делает ничего.",
+      "es": "El que intenta hacerlo todo no logra nada."
+    },
+    "modernComment": {
+      "tr": "Bugün kaç tane acil göreve başladın, kaçını bitirdin?",
+      "en": "How many urgent tasks did you start today, and how many did you finish?",
+      "de": "Wie viele dringende Aufgaben hast du heute begonnen und wie viele abgeschlossen?",
+      "fr": "Combien de tâches urgentes as-tu commencées aujourd'hui, et combien as-tu terminées?",
+      "ar": "كم مهمة عاجلة بدأتها اليوم، وكم أنهيت منها؟",
+      "ru": "Сколько срочных задач ты начал сегодня и сколько завершил?",
+      "es": "¿Cuántas tareas urgentes comenzaste hoy y cuántas terminaste?"
+    }
+  },
+  {
+    "id": 76,
+    "mode": "overload",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Amellerin Allah'a en sevimlisi, az da olsa devamlı olanıdır.",
+      "en": "The most beloved deeds to Allah are those done consistently, even if they are few.",
+      "de": "Die Allah liebsten Taten sind jene, die beständig getan werden, auch wenn sie wenig sind.",
+      "fr": "Les actes les plus aimés d'Allah sont ceux accomplis régulièrement, même s'ils sont peu nombreux.",
+      "ar": "أحب الأعمال إلى الله أدومها وإن قل.",
+      "ru": "Самые любимые Аллахом дела — те, что делаются постоянно, пусть даже и немного.",
+      "es": "Los actos más amados por Alá son los que se hacen de forma constante, aunque sean pocos."
+    },
+    "modernComment": {
+      "tr": "Hepsini bugün bitirmeye çalışmak yerine bir şeyi her gün yap.",
+      "en": "Instead of trying to finish everything today, do one thing every day.",
+      "de": "Anstatt zu versuchen, heute alles zu erledigen, tue jeden Tag eine Sache.",
+      "fr": "Au lieu d'essayer de tout finir aujourd'hui, fais une chose chaque jour.",
+      "ar": "بدلاً من محاولة إنهاء كل شيء اليوم، افعل شيئاً واحداً كل يوم.",
+      "ru": "Вместо того чтобы пытаться закончить всё сегодня, делай одно дело каждый день.",
+      "es": "En lugar de intentar terminar todo hoy, haz una cosa cada día."
+    }
+  },
+  {
+    "id": 77,
+    "mode": "overload",
+    "author": "Seneca",
+    "text": {
+      "tr": "Meşgul olan adam hiçbir zaman vakti olmadığını söyler; çünkü asıl meselesiyle hiç yüzleşmez.",
+      "en": "The busy man says he never has time; because he never faces his real concern.",
+      "de": "Der beschäftigte Mensch sagt, er habe nie Zeit; weil er sich nie seinem eigentlichen Anliegen stellt.",
+      "fr": "L'homme occupé dit qu'il n'a jamais le temps; car il ne fait jamais face à sa vraie préoccupation.",
+      "ar": "يقول الإنسان المشغول إنه لا وقت له أبداً؛ لأنه لا يواجه مشكلته الحقيقية أبداً.",
+      "ru": "Занятой человек говорит, что у него никогда нет времени; потому что он никогда не сталкивается со своей настоящей проблемой.",
+      "es": "El hombre ocupado dice que nunca tiene tiempo; porque nunca se enfrenta a su verdadera preocupación."
+    },
+    "modernComment": {
+      "tr": "Sürekli meşgul hissetmek üretken olmak demek değil.",
+      "en": "Feeling constantly busy doesn't mean you're productive.",
+      "de": "Sich ständig beschäftigt zu fühlen bedeutet nicht, produktiv zu sein.",
+      "fr": "Se sentir constamment occupé ne veut pas dire qu'on est productif.",
+      "ar": "الشعور بالانشغال الدائم لا يعني أنك منتج.",
+      "ru": "Чувство постоянной занятости не означает продуктивность.",
+      "es": "Sentirse constantemente ocupado no significa ser productivo."
+    }
+  },
+  {
+    "id": 78,
+    "mode": "reality",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Sabah kalktığında kendine söyle: Bugün zorlu insanlarla karşılaşacağım. Bunların hiçbiri bana zarar veremez.",
+      "en": "When you wake up in the morning, tell yourself: I will meet difficult people today. None of them can truly harm me.",
+      "de": "Wenn du morgens aufwachst, sage dir: Heute werde ich schwierigen Menschen begegnen. Keiner von ihnen kann mir wirklich schaden.",
+      "fr": "Quand tu te lèves le matin, dis-toi: Aujourd'hui je rencontrerai des personnes difficiles. Aucune ne peut vraiment me faire de mal.",
+      "ar": "عندما تستيقظ في الصباح، قل لنفسك: سألتقي بأشخاص صعبين اليوم. لا أحد منهم يستطيع أن يؤذيني حقاً.",
+      "ru": "Просыпаясь утром, скажи себе: сегодня я встречу трудных людей. Никто из них не сможет по-настоящему навредить мне.",
+      "es": "Cuando te despiertes por la mañana, dite: hoy me encontraré con personas difíciles. Ninguna de ellas puede hacerme daño de verdad."
+    },
+    "modernComment": {
+      "tr": "Twitter threads buna dahil.",
+      "en": "Twitter threads included.",
+      "de": "Twitter-Threads eingeschlossen.",
+      "fr": "Les fils Twitter y compris.",
+      "ar": "خيوط تويتر مشمولة.",
+      "ru": "Треды в Твиттере тоже в счёт.",
+      "es": "Los hilos de Twitter también incluidos."
+    }
+  },
+  {
+    "id": 79,
+    "mode": "reality",
+    "author": "Hz. Ali",
+    "text": {
+      "tr": "En büyük zenginlik akıl, en büyük yoksulluk ahmaklıktır.",
+      "en": "The greatest wealth is reason; the greatest poverty is foolishness.",
+      "de": "Der größte Reichtum ist Vernunft; die größte Armut ist Dummheit.",
+      "fr": "La plus grande richesse est la raison; la plus grande pauvreté est la sottise.",
+      "ar": "أعظم الغنى العقل، وأعظم الفقر الحمق.",
+      "ru": "Величайшее богатство — разум; величайшая бедность — глупость.",
+      "es": "La mayor riqueza es la razón; la mayor pobreza es la necedad."
+    },
+    "modernComment": {
+      "tr": "Dikkatini satan bir akıl, zengin sayılır mı?",
+      "en": "Is a mind that sells its attention truly wealthy?",
+      "de": "Ist ein Geist, der seine Aufmerksamkeit verkauft, wirklich reich?",
+      "fr": "Un esprit qui vend son attention est-il vraiment riche?",
+      "ar": "هل يُعدّ العقل الذي يبيع انتباهه غنياً حقاً؟",
+      "ru": "Можно ли считать богатым разум, продающий своё внимание?",
+      "es": "¿Es realmente rico un intelecto que vende su atención?"
+    }
+  },
+  {
+    "id": 80,
+    "mode": "reality",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "Dünyada bir garip ya da yolcu gibi ol.",
+      "en": "Be in this world as a stranger or a traveler.",
+      "de": "Sei in dieser Welt wie ein Fremder oder ein Reisender.",
+      "fr": "Sois dans ce monde comme un étranger ou un voyageur.",
+      "ar": "كن في الدنيا كأنك غريب أو عابر سبيل.",
+      "ru": "Будь в этом мире как чужестранец или путник.",
+      "es": "Sé en este mundo como un extranjero o un viajero."
+    },
+    "modernComment": {
+      "tr": "Geçici bir yerde kalıcı bir ev kurmaya çalışıyorsun.",
+      "en": "You're trying to build a permanent home in a temporary place.",
+      "de": "Du versuchst, ein dauerhaftes Zuhause an einem vorübergehenden Ort zu bauen.",
+      "fr": "Tu essaies de construire une maison permanente dans un endroit temporaire.",
+      "ar": "أنت تحاول بناء بيت دائم في مكان مؤقت.",
+      "ru": "Ты пытаешься построить постоянный дом в временном месте.",
+      "es": "Estás intentando construir un hogar permanente en un lugar temporal."
+    }
+  },
+  {
+    "id": 81,
+    "mode": "reality",
+    "author": "Seneca",
+    "text": {
+      "tr": "Hazırlık yaparken hayatını geçirme. Yaşamaya başla.",
+      "en": "While you are preparing to live, life is passing. Begin to live.",
+      "de": "Während du dich vorbereitest zu leben, geht das Leben vorbei. Fang an zu leben.",
+      "fr": "Pendant que tu te prépares à vivre, la vie passe. Commence à vivre.",
+      "ar": "بينما تستعد للعيش، تمر الحياة. ابدأ بالعيش.",
+      "ru": "Пока ты готовишься жить, жизнь проходит. Начни жить.",
+      "es": "Mientras te preparas para vivir, la vida pasa. Empieza a vivir."
+    },
+    "modernComment": {
+      "tr": "Ekrana baktığın her an, gerçek hayatın akıyor.",
+      "en": "Every moment you spend looking at a screen, your real life is flowing.",
+      "de": "Jeder Moment, den du auf einen Bildschirm starrst, fließt dein echtes Leben vorbei.",
+      "fr": "Chaque moment que tu passes à regarder un écran, ta vraie vie s'écoule.",
+      "ar": "كل لحظة تقضيها أمام الشاشة، حياتك الحقيقية تمضي.",
+      "ru": "Каждый момент, проведённый у экрана, — это твоя настоящая жизнь, которая уходит.",
+      "es": "Cada momento que pasas mirando una pantalla, tu vida real fluye."
+    }
+  },
+  {
+    "id": 82,
+    "mode": "reality",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "Anısı kalmayacak bir hayat, hiç yaşanmamış gibidir.",
+      "en": "A life that leaves no trace is as if it were never lived.",
+      "de": "Ein Leben, das keine Spur hinterlässt, ist, als wäre es nie gelebt worden.",
+      "fr": "Une vie qui ne laisse aucune trace est comme si elle n'avait jamais été vécue.",
+      "ar": "حياة لا تترك أثراً كأنها لم تُعَش قط.",
+      "ru": "Жизнь, не оставившая следа, — словно её никогда не было.",
+      "es": "Una vida que no deja huella es como si nunca hubiera sido vivida."
+    },
+    "modernComment": {
+      "tr": "Dijital ayak izin değil, gerçek izin ne bırakıyor?",
+      "en": "Not your digital footprint — what real trace are you leaving?",
+      "de": "Nicht dein digitaler Fußabdruck — welche echte Spur hinterlässt du?",
+      "fr": "Pas ton empreinte numérique — quelle vraie trace laisses-tu?",
+      "ar": "ليس أثرك الرقمي — بل ما الأثر الحقيقي الذي تتركه؟",
+      "ru": "Не цифровой след — какой реальный след ты оставляешь?",
+      "es": "No tu huella digital — ¿qué huella real estás dejando?"
+    }
+  },
+  {
+    "id": 83,
+    "mode": "reality",
+    "author": "Schopenhauer",
+    "text": {
+      "tr": "Neye sahip olmak istediğini söyle, sana kim olduğunu söyleyeyim.",
+      "en": "Tell me what you want to have, and I will tell you who you are.",
+      "de": "Sag mir, was du haben möchtest, und ich sage dir, wer du bist.",
+      "fr": "Dis-moi ce que tu veux avoir, et je te dirai qui tu es.",
+      "ar": "أخبرني بما تريد امتلاكه، وسأخبرك من أنت.",
+      "ru": "Скажи мне, чем ты хочешь владеть, и я скажу тебе, кто ты.",
+      "es": "Dime qué quieres tener, y te diré quién eres."
+    },
+    "modernComment": {
+      "tr": "Beğeni mi? Onay mı? Dikkat mi?",
+      "en": "Likes? Approval? Attention?",
+      "de": "Likes? Bestätigung? Aufmerksamkeit?",
+      "fr": "Des likes? De l'approbation? De l'attention?",
+      "ar": "إعجابات؟ موافقة؟ اهتمام؟",
+      "ru": "Лайки? Одобрение? Внимание?",
+      "es": "¿Likes? ¿Aprobación? ¿Atención?"
+    }
+  },
+  {
+    "id": 84,
+    "mode": "reality",
+    "author": "Mehmet Akif Ersoy",
+    "text": {
+      "tr": "Korkma! Cehennem olsa gelen, göğsümüzde söndürürüz; / Bu yol ki Hak yoludur, dönme bilmeyiz, yürürüz!",
+      "en": "Fear not! Were hell itself to come, we'd quench it in our breast; / This road is the road of Truth — we know no turning back, we walk on!",
+      "de": "Fürchte dich nicht! Käme die Hölle selbst, wir löschten sie an unserer Brust; / Dies ist der Weg der Wahrheit — wir kennen keine Umkehr, wir gehen weiter!",
+      "fr": "N'aie pas peur! L'enfer viendrait-il, nous l'éteindrions sur notre poitrine; / Cette voie est celle de la Vérité — nous ne savons reculer, nous avançons!",
+      "ar": "لا تَخَفْ! لو أقبلَ الجحيمُ نفسُه لأطفأناه في صدورِنا؛ / هذا سبيلُ الحقِّ، لا نعرفُ الرجوعَ، بل نمضي!",
+      "ru": "Не бойся! Приди хоть сам ад — мы погасим его в груди; / Это путь Истины — мы не знаем, что значит повернуть вспять, мы идём!",
+      "es": "¡No temas! Si viniera el infierno, lo apagaríamos en nuestro pecho; / Este camino es el de la Verdad — no sabemos retroceder, ¡avanzamos!"
+    },
+    "modernComment": {
+      "tr": "Telefonu bırakıp gerçek hayata adım atmak da bir cesaret ister.",
+      "en": "Putting down the phone and stepping into real life takes courage too.",
+      "de": "Auch das Handy wegzulegen und ins echte Leben zu treten erfordert Mut.",
+      "fr": "Poser le téléphone et entrer dans la vraie vie demande aussi du courage.",
+      "ar": "أن تضعَ الهاتفَ وتخطوَ إلى الحياةِ الحقيقيةِ يحتاجُ شجاعةً أيضاً.",
+      "ru": "Отложить телефон и шагнуть в настоящую жизнь — тоже требует мужества.",
+      "es": "Dejar el teléfono y dar el paso a la vida real también requiere valor."
+    }
+  },
+  {
+    "id": 85,
+    "mode": "reality",
+    "author": "İmam Gazali",
+    "text": {
+      "tr": "Ölümü çok hatırlayan, küçük şeylere az üzülür.",
+      "en": "One who often remembers death is little troubled by small things.",
+      "de": "Wer oft an den Tod denkt, wird wenig von kleinen Dingen beunruhigt.",
+      "fr": "Celui qui pense souvent à la mort est peu troublé par les petites choses.",
+      "ar": "من أكثر ذكر الموت، قلّ اضطرابه بالأمور الصغيرة.",
+      "ru": "Тот, кто часто помнит о смерти, мало тревожится о мелких вещах.",
+      "es": "Quien recuerda frecuentemente la muerte, se turba poco por las cosas pequeñas."
+    },
+    "modernComment": {
+      "tr": "Bu tartışma, bu yorum — ölüm döşeğinde aklına gelecek mi?",
+      "en": "This argument, this comment — will it cross your mind on your deathbed?",
+      "de": "Dieser Streit, dieser Kommentar — wird er dir auf dem Sterbebett in den Sinn kommen?",
+      "fr": "Cette dispute, ce commentaire — te viendront-ils à l'esprit sur ton lit de mort?",
+      "ar": "هذا الجدال، هذا التعليق — هل سيتبادر إلى ذهنك على فراش الموت؟",
+      "ru": "Этот спор, этот комментарий — придут ли они на ум на смертном одре?",
+      "es": "Esta discusión, este comentario — ¿te vendrán a la mente en tu lecho de muerte?"
+    }
+  },
+  {
+    "id": 86,
+    "mode": "reality",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Kaybedebileceğin şeylere bağlanma; kaybedilemeyen şeyleri sev.",
+      "en": "Don't attach yourself to things you can lose; love things that cannot be lost.",
+      "de": "Hänge dich nicht an Dinge, die du verlieren kannst; liebe Dinge, die nicht verloren werden können.",
+      "fr": "Ne t'attache pas aux choses que tu peux perdre; aime les choses qui ne peuvent pas être perdues.",
+      "ar": "لا تتعلق بالأشياء التي يمكن فقدانها؛ أحبّ الأشياء التي لا يمكن فقدانها.",
+      "ru": "Не привязывайся к тому, что можно потерять; люби то, что нельзя потерять.",
+      "es": "No te apegues a cosas que puedes perder; ama las cosas que no pueden perderse."
+    },
+    "modernComment": {
+      "tr": "Takipçin düşebilir, hesabın silinebilir. Karakterin silinmez.",
+      "en": "Your followers can drop, your account can be deleted. Your character cannot.",
+      "de": "Deine Follower können sinken, dein Konto kann gelöscht werden. Dein Charakter nicht.",
+      "fr": "Tes abonnés peuvent chuter, ton compte peut être supprimé. Pas ton caractère.",
+      "ar": "يمكن أن ينخفض عدد متابعيك، ويمكن حذف حسابك. لكن شخصيتك لا يمكن حذفها.",
+      "ru": "Твои подписчики могут уйти, аккаунт — удалить. Характер — нет.",
+      "es": "Tus seguidores pueden bajar, tu cuenta puede ser eliminada. Tu carácter no."
+    }
+  },
+  {
+    "id": 87,
+    "mode": "reality",
+    "author": "Engin Geçtan",
+    "text": {
+      "tr": "İnsan, var olduğu günden bu yana sürekli olarak, içinde yaşadığı dünyayı ve evreni tanımaya ve anlamaya çalışmış, ancak bu çabası içinde en az tanıyabildiği varlık yine kendisi olmuştur.",
+      "en": "Since the day he came into being, man has continually tried to know and understand the world and the universe he lives in — yet within that effort, the being he has managed to know the least has been himself.",
+      "de": "Seit dem Tag seiner Entstehung hat der Mensch beständig versucht, die Welt und das Universum, in dem er lebt, zu erkennen und zu verstehen — doch inmitten dieser Bemühung ist das Wesen, das er am wenigsten kennengelernt hat, er selbst geblieben.",
+      "fr": "Depuis le jour de son apparition, l'homme n'a cessé de chercher à connaître et à comprendre le monde et l'univers dans lequel il vit — mais dans cet effort, l'être qu'il a le moins réussi à connaître aura été lui-même.",
+      "ar": "منذ يوم وجوده، ما فتئ الإنسان يحاول معرفة وفهم العالم والكون الذي يعيش فيه — إلا أن الكائن الذي عرفه أقل من غيره في خضم هذا الجهد كان نفسه.",
+      "ru": "С самого дня своего появления человек непрестанно пытался познать и понять мир и вселенную, в которой живёт, — но в этом усилии существом, которое он познал меньше всего, оказался он сам.",
+      "es": "Desde el día de su existencia, el ser humano ha intentado continuamente conocer y comprender el mundo y el universo en el que vive; sin embargo, en ese esfuerzo, el ser que menos ha logrado conocer ha sido él mismo."
+    },
+    "modernComment": {
+      "tr": "Dünyanın haberini saniyede alıyorsun. Peki en son ne zaman kendi içine baktın?",
+      "en": "You get news from the whole world in a second. So when did you last look inside yourself?",
+      "de": "Du erfährst Neuigkeiten aus der ganzen Welt in einer Sekunde. Wann hast du zuletzt in dich selbst geschaut?",
+      "fr": "Tu reçois des nouvelles du monde entier en une seconde. Alors, quand as-tu regardé en toi pour la dernière fois?",
+      "ar": "تصلك أخبار العالم كله في ثانية واحدة. فمتى كانت آخر مرة نظرت فيها إلى داخلك؟",
+      "ru": "Ты узнаёшь новости со всего мира за секунду. А когда ты в последний раз заглядывал внутрь себя?",
+      "es": "Recibes noticias de todo el mundo en un segundo. Entonces, ¿cuándo fue la última vez que miraste dentro de ti mismo?"
+    }
+  },
+  {
+    "id": 88,
+    "mode": "reality",
+    "author": "Seneca",
+    "text": {
+      "tr": "Her sabah, yeni bir hayat hediyesidir. Onu boşa harcama.",
+      "en": "Every morning is a gift of new life. Do not waste it.",
+      "de": "Jeder Morgen ist ein Geschenk des neuen Lebens. Verschwende es nicht.",
+      "fr": "Chaque matin est un don de vie nouvelle. Ne le gaspille pas.",
+      "ar": "كل صباح هدية من الحياة الجديدة. لا تهدره.",
+      "ru": "Каждое утро — подарок новой жизни. Не трать его впустую.",
+      "es": "Cada mañana es un regalo de nueva vida. No la desperdicies."
+    },
+    "modernComment": {
+      "tr": "Bu sabah uyandığında ilk baktığın şey ne oldu?",
+      "en": "What was the first thing you looked at when you woke up this morning?",
+      "de": "Was war das Erste, auf das du heute Morgen beim Aufwachen geschaut hast?",
+      "fr": "Quelle a été la première chose que tu as regardée en te réveillant ce matin?",
+      "ar": "ما أول شيء نظرت إليه حين استيقظت هذا الصباح؟",
+      "ru": "На что ты первым делом посмотрел, когда проснулся сегодня утром?",
+      "es": "¿Qué fue lo primero que miraste al despertar esta mañana?"
+    }
+  },
+  {
+    "id": 89,
+    "mode": "reality",
+    "author": "Teoman Duralı",
+    "text": {
+      "tr": "Ölüm, dünya bilgisinin kesinlikle sonlandığı ufuk çizgisidir. O kapıyı bize açan tek anahtar, imandır.",
+      "en": "Death is the horizon line where all worldly knowledge finally ends. The only key that opens that door for us is faith.",
+      "de": "Der Tod ist die Horizontlinie, an der alles weltliche Wissen endgültig endet. Der einzige Schlüssel, der uns diese Tür öffnet, ist der Glaube.",
+      "fr": "La mort est la ligne d'horizon où tout savoir terrestre s'arrête définitivement. La seule clé qui nous ouvre cette porte est la foi.",
+      "ar": "الموت هو خط الأفق الذي تنتهي عنده كل معرفة دنيوية نهائياً. والمفتاح الوحيد الذي يفتح لنا ذلك الباب هو الإيمان.",
+      "ru": "Смерть — это линия горизонта, где окончательно обрывается всё мирское знание. Единственный ключ, открывающий нам эту дверь, — вера.",
+      "es": "La muerte es la línea del horizonte donde todo conocimiento terrenal finalmente termina. La única llave que nos abre esa puerta es la fe."
+    },
+    "modernComment": {
+      "tr": "Ekrandaki hiçbir bilgi seni o ufkun ötesine taşıyamaz.",
+      "en": "No piece of information on your screen can carry you past that horizon.",
+      "de": "Keine Information auf deinem Bildschirm kann dich über diesen Horizont hinaustragen.",
+      "fr": "Aucune information sur ton écran ne peut te porter au-delà de cet horizon.",
+      "ar": "لا معلومة على شاشتك يمكنها أن تحملك إلى ما وراء ذلك الأفق.",
+      "ru": "Никакая информация на твоём экране не сможет перенести тебя за эту черту горизонта.",
+      "es": "Ninguna información en tu pantalla puede llevarte más allá de ese horizonte."
+    }
+  },
+  {
+    "id": 90,
+    "mode": "reality",
+    "author": "Nurettin Topçu",
+    "text": {
+      "tr": "Bin nedametle nihayet anladık ki dünyada belki her şeyi bulmak kolaymış; kendini bulmaksa zor.",
+      "en": "With a thousand regrets we finally understood: in this world it may be easy to find everything — but to find oneself is hard.",
+      "de": "Mit tausend Reuegefühlen begriffen wir endlich: In dieser Welt mag es leicht sein, alles zu finden — doch sich selbst zu finden ist schwer.",
+      "fr": "Avec mille regrets, nous avons enfin compris: en ce monde, il est peut-être facile de tout trouver — mais se trouver soi-même est difficile.",
+      "ar": "بألفِ ندمٍ أدركنا أخيراً: قد يكونُ من السهلِ أن تجدَ كلَّ شيءٍ في الدنيا، أمّا أن تجدَ نفسَك فذاك هو العسير.",
+      "ru": "С тысячью сожалений мы наконец поняли: в этом мире, быть может, легко найти всё — но найти себя трудно.",
+      "es": "Con mil arrepentimientos comprendimos al fin: en este mundo quizá sea fácil encontrarlo todo — pero encontrarse a uno mismo es difícil."
+    },
+    "modernComment": {
+      "tr": "Aradığın her cevap arama çubuğunda var; kendin hariç.",
+      "en": "Every answer you seek is in the search bar — except yourself.",
+      "de": "Jede Antwort, die du suchst, steht in der Suchleiste — außer dir selbst.",
+      "fr": "Chaque réponse que tu cherches est dans la barre de recherche — sauf toi-même.",
+      "ar": "كلُّ إجابةٍ تبحثُ عنها في شريطِ البحث — إلا نفسَك.",
+      "ru": "Любой ответ, что ты ищешь, есть в строке поиска — кроме тебя самого.",
+      "es": "Cada respuesta que buscas está en la barra de búsqueda — excepto tú mismo."
+    }
+  },
+  {
+    "id": 91,
+    "mode": "reality",
+    "author": "Mevlana",
+    "text": {
+      "tr": "Su, geminin içine dolarsa onu batırır; altında kalırsa yüzdürür.",
+      "en": "Water inside the ship will sink it; water beneath it keeps it afloat.",
+      "de": "Wasser im Schiff lässt es sinken; Wasser unter ihm hält es über Wasser.",
+      "fr": "L'eau dans le navire le fait sombrer; l'eau sous lui le maintient à flot.",
+      "ar": "الماءُ إن دخلَ السفينةَ أغرقها، وإن بقيَ تحتها حملها.",
+      "ru": "Вода внутри корабля топит его; вода под ним держит его на плаву.",
+      "es": "El agua dentro del barco lo hunde; el agua debajo lo mantiene a flote."
+    },
+    "modernComment": {
+      "tr": "Dünya etrafında olsun, içinde değil. Telefon cebinde kalsın, kalbinde değil.",
+      "en": "Let the world be around you, not inside you. Keep the phone in your pocket, not in your heart.",
+      "de": "Lass die Welt um dich sein, nicht in dir. Behalte das Handy in der Tasche, nicht im Herzen.",
+      "fr": "Que le monde soit autour de toi, non en toi. Garde le téléphone dans ta poche, pas dans ton cœur.",
+      "ar": "لِيكُنِ العالَمُ حولَك لا في داخلك. اجعلِ الهاتفَ في جيبك لا في قلبك.",
+      "ru": "Пусть мир будет вокруг тебя, а не внутри. Держи телефон в кармане, а не в сердце.",
+      "es": "Que el mundo esté a tu alrededor, no dentro de ti. Mantén el teléfono en tu bolsillo, no en tu corazón."
+    }
+  },
+  {
+    "id": 92,
+    "mode": "reality",
+    "author": "İmam Gazali",
+    "text": {
+      "tr": "Dünyaya olan sevgin seni ahiretteki yerinden habersiz kılar.",
+      "en": "Your love of this world makes you unaware of your place in the hereafter.",
+      "de": "Deine Liebe zur Welt lässt dich deinen Platz im Jenseits vergessen.",
+      "fr": "Ton amour pour ce monde te rend inconscient de ta place dans l'au-delà.",
+      "ar": "حبّك للدنيا يجعلك غافلاً عن مكانتك في الآخرة.",
+      "ru": "Любовь к этому миру делает тебя безразличным к своему положению в будущей жизни.",
+      "es": "Tu amor por este mundo te hace inconsciente de tu lugar en el más allá."
+    },
+    "modernComment": {
+      "tr": "Dijital ün ne kadar sürer? Ahiretteki hesap ise sonsuz.",
+      "en": "How long does digital fame last? The hereafter's account is eternal.",
+      "de": "Wie lange hält digitaler Ruhm? Die Abrechnung des Jenseits ist ewig.",
+      "fr": "Combien de temps dure la célébrité numérique? Le compte de l'au-delà est éternel.",
+      "ar": "كم تدوم الشهرة الرقمية؟ أما حساب الآخرة فأبدي.",
+      "ru": "Как долго длится цифровая слава? Счёт загробной жизни — вечен.",
+      "es": "¿Cuánto dura la fama digital? La cuenta del más allá es eterna."
+    }
+  },
+  {
+    "id": 93,
+    "mode": "reality",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Sahip olduklarına sevin. Sahip olmak istediklerini hayal etmeye durma.",
+      "en": "Rejoice in what you have. Stop fantasizing about what you want to have.",
+      "de": "Freue dich über das, was du hast. Höre auf, dir vorzustellen, was du haben möchtest.",
+      "fr": "Réjouis-toi de ce que tu as. Arrête de fantasmer sur ce que tu voudrais avoir.",
+      "ar": "افرح بما لديك. توقف عن التخيل بما تريد امتلاكه.",
+      "ru": "Радуйся тому, что имеешь. Перестань мечтать о том, что хочешь иметь.",
+      "es": "Alégrate con lo que tienes. Deja de fantasear con lo que quieres tener."
+    },
+    "modernComment": {
+      "tr": "Başkasının hayatını izlemek kendi hayatını durduruyor.",
+      "en": "Watching someone else's life is pausing your own.",
+      "de": "Das Leben eines anderen zu beobachten hält dein eigenes an.",
+      "fr": "Observer la vie de quelqu'un d'autre met la tienne en pause.",
+      "ar": "مشاهدة حياة شخص آخر يوقف حياتك.",
+      "ru": "Наблюдение за чужой жизнью ставит твою жизнь на паузу.",
+      "es": "Observar la vida de otro pone en pausa la tuya."
+    }
+  },
+  {
+    "id": 94,
+    "mode": "reality",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Her an ya geçmişe ya da geleceğe aittir. Şimdi ise yaşanmayı bekliyor.",
+      "en": "Every moment belongs either to the past or the future. The present is waiting to be lived.",
+      "de": "Jeder Moment gehört entweder der Vergangenheit oder der Zukunft. Die Gegenwart wartet darauf, gelebt zu werden.",
+      "fr": "Chaque moment appartient soit au passé, soit au futur. Le présent attend d'être vécu.",
+      "ar": "كل لحظة تنتمي إما إلى الماضي أو المستقبل. أما الحاضر فينتظر أن يُعاش.",
+      "ru": "Каждый момент принадлежит либо прошлому, либо будущему. Настоящее ждёт, чтобы его прожили.",
+      "es": "Cada momento pertenece al pasado o al futuro. El presente está esperando ser vivido."
+    },
+    "modernComment": {
+      "tr": "Ekrana baktığın her an, 'şimdi'yi kaçırıyorsun.",
+      "en": "Every moment you look at a screen, you miss the 'now'.",
+      "de": "Jeder Moment, in dem du auf einen Bildschirm schaust, verpasst du das 'Jetzt'.",
+      "fr": "Chaque moment où tu regardes un écran, tu rates le 'maintenant'.",
+      "ar": "كل لحظة تنظر فيها إلى الشاشة، تفوّت 'الآن'.",
+      "ru": "Каждый момент, когда ты смотришь в экран, ты упускаешь «сейчас».",
+      "es": "Cada momento que miras una pantalla, te pierdes el 'ahora'."
+    }
+  },
+  {
+    "id": 95,
+    "mode": "reality",
+    "author": "Epiktetos",
+    "text": {
+      "tr": "Bir insan ne kadar az arzularsa o kadar mutludur.",
+      "en": "The less a man desires, the happier he is.",
+      "de": "Je weniger ein Mensch begehrt, desto glücklicher ist er.",
+      "fr": "Moins un homme désire, plus il est heureux.",
+      "ar": "كلما قل تمني الإنسان، كان أكثر سعادة.",
+      "ru": "Чем меньше человек желает, тем он счастливее.",
+      "es": "Cuanto menos desea un hombre, más feliz es."
+    },
+    "modernComment": {
+      "tr": "Ama algoritma arzularını sürekli besliyor.",
+      "en": "But the algorithm keeps feeding your desires.",
+      "de": "Aber der Algorithmus nährt deine Wünsche ständig.",
+      "fr": "Mais l'algorithme alimente constamment tes désirs.",
+      "ar": "لكن الخوارزمية تغذي رغباتك باستمرار.",
+      "ru": "Но алгоритм постоянно питает твои желания.",
+      "es": "Pero el algoritmo sigue alimentando tus deseos."
+    }
+  },
+  {
+    "id": 96,
+    "mode": "reality",
+    "author": "Cemil Meriç",
+    "text": {
+      "tr": "Kitaptan değil, kitapsızlıktan korkmalıyız.",
+      "en": "It is not the book we should fear, but the absence of books.",
+      "de": "Nicht das Buch sollten wir fürchten, sondern die Buchlosigkeit.",
+      "fr": "Ce n'est pas le livre qu'il faut craindre, mais l'absence de livres.",
+      "ar": "ليس الكتابُ ما نخشاه، بل غيابُ الكتاب.",
+      "ru": "Бояться надо не книги, а бескнижья.",
+      "es": "No es el libro lo que debemos temer, sino la ausencia de libros."
+    },
+    "modernComment": {
+      "tr": "Telefonun dolu, zihnin boş. Asıl korkulması gereken bu boşluk.",
+      "en": "Your phone is full, your mind is empty. That emptiness is the thing to fear.",
+      "de": "Dein Handy ist voll, dein Geist ist leer. Diese Leere ist es, die man fürchten sollte.",
+      "fr": "Ton téléphone est plein, ton esprit est vide. C'est ce vide qu'il faut craindre.",
+      "ar": "هاتفُك مملوءٌ وعقلُك خاوٍ. هذا الخواءُ هو ما ينبغي أن نخشاه.",
+      "ru": "Телефон полон, разум пуст. Бояться надо именно этой пустоты.",
+      "es": "Tu teléfono está lleno, tu mente vacía. Es ese vacío lo que hay que temer."
+    }
+  },
+  {
+    "id": 97,
+    "mode": "reality",
+    "author": "Seneca",
+    "text": {
+      "tr": "İnsanlar ölümden değil, ölüm düşüncesinden korkar.",
+      "en": "Men fear not death itself, but the thought of death.",
+      "de": "Menschen fürchten nicht den Tod selbst, sondern den Gedanken daran.",
+      "fr": "Les hommes ne craignent pas la mort elle-même, mais l'idée de la mort.",
+      "ar": "البشر لا يخافون الموت نفسه، بل فكرة الموت.",
+      "ru": "Люди боятся не самой смерти, а мысли о смерти.",
+      "es": "Los hombres no temen la muerte en sí, sino la idea de la muerte."
+    },
+    "modernComment": {
+      "tr": "Sosyal medyada gördüklerin de düşüncenin kendisi değil, gölgesi.",
+      "en": "What you see on social media is also a shadow of thought, not thought itself.",
+      "de": "Was du in sozialen Medien siehst, ist auch ein Schatten des Denkens, nicht das Denken selbst.",
+      "fr": "Ce que tu vois sur les réseaux sociaux est aussi une ombre de la pensée, pas la pensée elle-même.",
+      "ar": "ما تراه على وسائل التواصل الاجتماعي هو أيضاً ظل الفكر، ليس الفكر نفسه.",
+      "ru": "То, что ты видишь в социальных сетях, — тоже тень мысли, а не сама мысль.",
+      "es": "Lo que ves en las redes sociales también es una sombra del pensamiento, no el pensamiento mismo."
+    }
+  },
+  {
+    "id": 98,
+    "mode": "reality",
+    "author": "Sezai Karakoç",
+    "text": {
+      "tr": "Hayat sade olmalı, ama yalın olmamalı.",
+      "en": "Life should be simple, yet never bare.",
+      "de": "Das Leben sollte schlicht sein, doch niemals kahl.",
+      "fr": "La vie doit être simple, mais jamais dépouillée.",
+      "ar": "ينبغي أن تكونَ الحياةُ بسيطةً، لا جرداءَ خاوية.",
+      "ru": "Жизнь должна быть простой, но не пустой.",
+      "es": "La vida debe ser sencilla, pero nunca vacía."
+    },
+    "modernComment": {
+      "tr": "Sadelik boşluk değildir. Ekranı kapatınca geriye anlam kalsın.",
+      "en": "Simplicity is not emptiness. When the screen goes dark, let meaning remain.",
+      "de": "Schlichtheit ist nicht Leere. Wenn der Bildschirm erlischt, bleibe Sinn zurück.",
+      "fr": "La simplicité n'est pas le vide. Quand l'écran s'éteint, que le sens demeure.",
+      "ar": "البساطةُ ليست فراغاً. حين تنطفئُ الشاشةُ، فليبقَ المعنى.",
+      "ru": "Простота — это не пустота. Когда экран гаснет, пусть остаётся смысл.",
+      "es": "La sencillez no es vacío. Cuando la pantalla se apaga, que quede el sentido."
+    }
+  },
+  {
+    "id": 99,
+    "mode": "reality",
+    "author": "Sezai Karakoç",
+    "text": {
+      "tr": "Ot gibi var olacağına, öl ve yeniden diril.",
+      "en": "Rather than exist like a weed, die and be reborn.",
+      "de": "Statt wie Unkraut zu existieren, stirb und werde neu geboren.",
+      "fr": "Plutôt que d'exister comme une herbe, meurs et renais.",
+      "ar": "بدلاً من أن توجدَ كالعُشب، مُتْ ثم انبعثْ من جديد.",
+      "ru": "Чем существовать, как сорняк, — умри и воскресни заново.",
+      "es": "En vez de existir como una mala hierba, muere y renace."
+    },
+    "modernComment": {
+      "tr": "Saatlerce kaydırmak yaşamak değil, var olmak bile değil.",
+      "en": "Scrolling for hours isn't living — it isn't even truly existing.",
+      "de": "Stundenlanges Scrollen ist kein Leben — es ist nicht einmal wahres Dasein.",
+      "fr": "Faire défiler pendant des heures, ce n'est pas vivre — ce n'est même pas exister vraiment.",
+      "ar": "التمريرُ لساعاتٍ ليس حياةً — بل ليس وجوداً حقيقياً أصلاً.",
+      "ru": "Скроллить часами — не жить; это даже не подлинное существование.",
+      "es": "Desplazarse durante horas no es vivir — ni siquiera es existir de verdad."
+    }
+  },
+  {
+    "id": 100,
+    "mode": "reality",
+    "author": "Mehmet Akif Ersoy",
+    "text": {
+      "tr": "Allah'a dayan, sa'ye sarıl, hikmete râm ol; / Yol varsa budur, bilmiyorum başka çıkar yol.",
+      "en": "Lean on God, hold fast to toil, yield to wisdom; / If there's a way, it's this — I know no other road.",
+      "de": "Vertrau auf Gott, ergreife die Mühe, beuge dich der Weisheit; / Gibt es einen Weg, ist es dieser — ich kenne keinen andern.",
+      "fr": "Appuie-toi sur Dieu, saisis l'effort, plie-toi à la sagesse; / S'il est une voie, c'est celle-ci — je n'en connais point d'autre.",
+      "ar": "تَوكّلْ على اللهِ، وشُدَّ على السعيِ، واخضعْ للحكمة؛ / إن كان ثَمَّ سبيلٌ فهو هذا، ولا أعرفُ سواه.",
+      "ru": "Обопрись на Бога, держись за труд, склонись пред мудростью; / Если есть путь — то этот; иного я не знаю.",
+      "es": "Apóyate en Dios, aférrate al esfuerzo, ríndete a la sabiduría; / Si hay un camino, es este — no conozco otro."
+    },
+    "modernComment": {
+      "tr": "Çıkış yolu ekranı kaydırmakta değil; dayan, çalış, kalk.",
+      "en": "The way out isn't in scrolling; lean, work, rise.",
+      "de": "Der Ausweg liegt nicht im Scrollen; vertrau, arbeite, steh auf.",
+      "fr": "L'issue n'est pas dans le défilement; appuie-toi, travaille, lève-toi.",
+      "ar": "المخرجُ ليس في التمرير؛ توكّلْ، واعملْ، وانهضْ.",
+      "ru": "Выход не в скроллинге; обопрись, трудись, поднимись.",
+      "es": "La salida no está en el desplazamiento; apóyate, trabaja, levántate."
+    }
+  },
+  {
+    "id": 101,
+    "mode": "reality",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "Çabuk ölüp gidecekler, hem ölenler hem de hatırlayanlar.",
+      "en": "They will all soon be forgotten: both those who die and those who remember them.",
+      "de": "Sie werden alle bald vergessen sein: sowohl die Sterbenden als auch die, die sich an sie erinnern.",
+      "fr": "Ils seront bientôt tous oubliés: ceux qui meurent et ceux qui se souviennent d'eux.",
+      "ar": "سيُنسون جميعاً قريباً: سواء من ماتوا أو من يتذكرونهم.",
+      "ru": "Все они скоро будут забыты: и те, кто умирает, и те, кто их помнит.",
+      "es": "Pronto serán olvidados todos: tanto los que mueren como los que los recuerdan."
+    },
+    "modernComment": {
+      "tr": "Bugün öfkelendiğin şey, beş yıl sonra kimsenin aklında kalmayacak.",
+      "en": "What angered you today will be forgotten by everyone in five years.",
+      "de": "Was dich heute geärgert hat, wird in fünf Jahren niemand mehr im Kopf haben.",
+      "fr": "Ce qui t'a mis en colère aujourd'hui, personne ne s'en souviendra dans cinq ans.",
+      "ar": "ما أغضبك اليوم لن يتذكره أحد بعد خمس سنوات.",
+      "ru": "То, что разозлило тебя сегодня, никто не вспомнит через пять лет.",
+      "es": "Lo que te enojó hoy, nadie lo recordará en cinco años."
+    }
+  },
+  {
+    "id": 102,
+    "mode": "reality",
+    "author": "İbn Kayyim el-Cevziyye",
+    "text": {
+      "tr": "Kalbin diriliği, ölümü çokça hatırlamaya bağlıdır.",
+      "en": "The vitality of the heart depends on frequently remembering death.",
+      "de": "Die Vitalität des Herzens hängt davon ab, häufig an den Tod zu denken.",
+      "fr": "La vitalité du cœur dépend de se souvenir fréquemment de la mort.",
+      "ar": "حياة القلب مرتبطة بكثرة ذكر الموت.",
+      "ru": "Жизненность сердца зависит от частого памятования о смерти.",
+      "es": "La vitalidad del corazón depende de recordar frecuentemente la muerte."
+    },
+    "modernComment": {
+      "tr": "Ölümü düşünmek kaçınmak değil, bilinçli yaşamaktır.",
+      "en": "Thinking about death isn't avoiding life; it's living consciously.",
+      "de": "An den Tod zu denken bedeutet nicht, dem Leben auszuweichen; es bedeutet, bewusst zu leben.",
+      "fr": "Penser à la mort, ce n'est pas fuir la vie; c'est vivre consciemment.",
+      "ar": "التفكير في الموت ليس هرباً من الحياة؛ إنه العيش بوعي.",
+      "ru": "Думать о смерти — значит не избегать жизни, а жить осознанно.",
+      "es": "Pensar en la muerte no es huir de la vida; es vivir conscientemente."
+    }
+  },
+  {
+    "id": 103,
+    "mode": "reality",
+    "author": "Sabahattin Ali",
+    "text": {
+      "tr": "İnsan tahammül edemeyeceğini zannettiği şeylere pek çabuk alışıyor ve katlanıyor.",
+      "en": "A person adapts to, and endures, the very things he believed he could never bear — far more quickly than he thought.",
+      "de": "Der Mensch gewöhnt sich erstaunlich schnell an die Dinge, von denen er glaubte, sie nie ertragen zu können, und erträgt sie.",
+      "fr": "L'homme s'habitue très vite aux choses qu'il croyait insupportables, et il les endure.",
+      "ar": "يتعوّد الإنسان بسرعة عجيبة على الأشياء التي ظنّ أنه لن يحتملها، ويتحمّلها.",
+      "ru": "Человек на удивление быстро привыкает — и мирится — с тем, что, как ему казалось, он никогда не сможет вынести.",
+      "es": "El ser humano se acostumbra sorprendentemente rápido a las cosas que creía no poder soportar, y las tolera."
+    },
+    "modernComment": {
+      "tr": "Önce 'asla bakmam' dediğin bildirim, bir ay sonra günün en sıradan alışkanlığı oluyor.",
+      "en": "The notification you swore you'd never check becomes, a month later, the most ordinary habit of your day.",
+      "de": "Die Benachrichtigung, bei der du geschworen hast, sie nie zu checken, wird einen Monat später zur banalsten Gewohnheit deines Tages.",
+      "fr": "La notification que tu jurais ne jamais regarder devient, un mois plus tard, l'habitude la plus banale de ta journée.",
+      "ar": "الإشعار الذي أقسمت ألا تتفقده أبداً يصبح، بعد شهر، أكثر عاداتك اليومية اعتيادية.",
+      "ru": "Уведомление, которое ты клялся никогда не проверять, через месяц становится самой обычной привычкой твоего дня.",
+      "es": "La notificación que juraste que nunca revisarías se convierte, un mes después, en el hábito más ordinario de tu día."
+    }
+  },
+  {
+    "id": 104,
+    "mode": "reality",
+    "author": "Kur'an-ı Kerim",
+    "text": {
+      "tr": "Asra yemin olsun ki insan gerçekten hüsrandadır. Ancak iman edip salih amel işleyenler, birbirlerine hakkı ve sabrı tavsiye edenler hariç.",
+      "en": "By time, indeed, mankind is in loss. Except for those who believe, do righteous deeds, and advise each other to truth and patience.",
+      "de": "Beim Zeitalter, wahrlich, der Mensch ist im Verlust. Außer denen, die glauben, gute Werke tun und sich gegenseitig zur Wahrheit und zur Geduld ermahnen.",
+      "fr": "Par le temps, en vérité, l'être humain est en perdition. Sauf ceux qui croient, accomplissent de bonnes œuvres et s'enjoignent mutuellement la vérité et la patience.",
+      "ar": "وَالْعَصْرِ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ.",
+      "ru": "Клянусь временем, поистине, человек в убытке. Кроме тех, кто уверовал, совершал праведные дела и заповедал друг другу истину и терпение.",
+      "es": "Por el tiempo, en verdad, el ser humano está en pérdida. Excepto los que creen, hacen buenas obras y se aconsejan mutuamente la verdad y la paciencia."
+    },
+    "modernComment": {
+      "tr": "Vakit akıp gidiyor. Sen ne üzerine inşa ediyorsun?",
+      "en": "Time is flowing. What are you building?",
+      "de": "Die Zeit fließt. Was baust du auf?",
+      "fr": "Le temps s'écoule. Sur quoi bâtis-tu?",
+      "ar": "الوقت يمضي. على ماذا تبني؟",
+      "ru": "Время течёт. Что ты строишь?",
+      "es": "El tiempo fluye. ¿Qué estás construyendo?"
+    }
+  },
+  {
+    "id": 105,
+    "mode": "reality",
+    "author": "Konfüçyüs",
+    "text": {
+      "tr": "Bildiğini bildiğini, bilmediğini de bilmediğini bilmek — işte bilgi budur.",
+      "en": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it — this is knowledge.",
+      "de": "Wenn du etwas weißt, zu wissen, dass du es weißt; und wenn du etwas nicht weißt, zuzugeben, dass du es nicht weißt — das ist Wissen.",
+      "fr": "Quand tu sais une chose, savoir que tu la sais; et quand tu ne la sais pas, admettre que tu ne la sais pas — voilà la connaissance.",
+      "ar": "أن تعلم أنك تعلم ما تعلم، وأن تعلم أنك لا تعلم ما لا تعلم — تلك هي المعرفة.",
+      "ru": "Знать, что знаешь, когда знаешь, и знать, что не знаешь, когда не знаешь — вот подлинное знание.",
+      "es": "Saber que sabes lo que sabes, y saber que no sabes lo que no sabes — eso es el conocimiento."
+    },
+    "modernComment": {
+      "tr": "Ekrandaki her başlığı 'biliyorum' sanmak, cehaletin en rahat hâlidir.",
+      "en": "Assuming you 'already know' every headline on your screen is the most comfortable form of ignorance.",
+      "de": "Zu glauben, du 'wüsstest schon' jede Überschrift auf deinem Bildschirm, ist die bequemste Form der Unwissenheit.",
+      "fr": "Croire que tu 'sais déjà' chaque titre sur ton écran est la forme la plus confortable de l'ignorance.",
+      "ar": "افتراض أنك 'تعرف بالفعل' كل عنوان على شاشتك هو أرْيَح أشكال الجهل.",
+      "ru": "Считать, что ты «и так знаешь» каждый заголовок на экране, — самая удобная форма невежества.",
+      "es": "Suponer que 'ya sabes' cada titular en tu pantalla es la forma más cómoda de la ignorancia."
+    }
+  },
+  {
+    "id": 106,
+    "mode": "reality",
+    "author": "Seneca",
+    "text": {
+      "tr": "Hayatın kısalığından şikayet etme; onu boşa harcamaktan şikayet et.",
+      "en": "Don't complain about life being short; complain about wasting it.",
+      "de": "Beschwere dich nicht, dass das Leben kurz ist; beschwere dich, dass du es verschwendest.",
+      "fr": "Ne te plains pas que la vie soit courte; plains-toi de la gaspiller.",
+      "ar": "لا تشكو من قصر الحياة؛ اشكُ من إهدارها.",
+      "ru": "Не жалуйся, что жизнь коротка; жалуйся, что тратишь её впустую.",
+      "es": "No te quejes de que la vida sea corta; quéjate de malgastarla."
+    },
+    "modernComment": {
+      "tr": "Ortalama bir insan hayatının 7 yılını ekrana bakarak geçiriyor.",
+      "en": "The average person spends 7 years of their life looking at screens.",
+      "de": "Der Durchschnittsmensch verbringt 7 Jahre seines Lebens damit, auf Bildschirme zu schauen.",
+      "fr": "La personne moyenne passe 7 ans de sa vie à regarder des écrans.",
+      "ar": "يقضي الشخص العادي 7 سنوات من حياته ينظر إلى الشاشات.",
+      "ru": "Среднестатистический человек проводит 7 лет своей жизни, глядя в экраны.",
+      "es": "La persona promedio pasa 7 años de su vida mirando pantallas."
+    }
+  },
+  {
+    "id": 107,
+    "mode": "reality",
+    "author": "Mehmet Akif Ersoy",
+    "text": {
+      "tr": "Azmiyle, ümîdiyle yaşar hep yaşayanlar.",
+      "en": "Those who truly live, live by their resolve and their hope.",
+      "de": "Die wahrhaft Lebenden leben von ihrer Entschlossenheit und ihrer Hoffnung.",
+      "fr": "Ceux qui vivent vraiment vivent de leur volonté et de leur espérance.",
+      "ar": "إنّما يحيا الأحياءُ حقّاً بعزمِهم ورجائِهم.",
+      "ru": "Те, кто живёт по-настоящему, живут решимостью и надеждой.",
+      "es": "Quienes de verdad viven, viven por su determinación y su esperanza."
+    },
+    "modernComment": {
+      "tr": "Ekran karşısında geçen saatlerde ne azim var, ne ümit.",
+      "en": "In the hours spent before a screen there's neither resolve nor hope.",
+      "de": "In den Stunden vor dem Bildschirm liegt weder Entschlossenheit noch Hoffnung.",
+      "fr": "Dans les heures passées devant un écran, il n'y a ni volonté ni espérance.",
+      "ar": "في الساعاتِ التي تُقضى أمامَ الشاشةِ لا عزمَ ولا رجاء.",
+      "ru": "В часах, проведённых у экрана, нет ни решимости, ни надежды.",
+      "es": "En las horas pasadas ante una pantalla no hay ni determinación ni esperanza."
+    }
+  },
+  {
+    "id": 108,
+    "mode": "reality",
+    "author": "Herakleitos",
+    "text": {
+      "tr": "Karakterini değiştirmek, ikamet ettiğin şehri değiştirmekten zordur.",
+      "en": "It is harder to change your character than the city in which you live.",
+      "de": "Es ist schwerer, seinen Charakter zu ändern als die Stadt, in der man lebt.",
+      "fr": "Il est plus difficile de changer son caractère que la ville dans laquelle on vit.",
+      "ar": "من الأصعب تغيير شخصيتك من تغيير المدينة التي تعيش فيها.",
+      "ru": "Изменить свой характер труднее, чем изменить город, в котором живёшь.",
+      "es": "Es más difícil cambiar tu carácter que la ciudad en la que vives."
+    },
+    "modernComment": {
+      "tr": "Uygulamayı silmek yeterli değil. Alışkanlık değişmeli.",
+      "en": "Deleting the app is not enough. The habit must change.",
+      "de": "Die App zu löschen reicht nicht. Die Gewohnheit muss sich ändern.",
+      "fr": "Supprimer l'application ne suffit pas. L'habitude doit changer.",
+      "ar": "حذف التطبيق لا يكفي. العادة يجب أن تتغير.",
+      "ru": "Удалить приложение недостаточно. Должна измениться привычка.",
+      "es": "Eliminar la aplicación no es suficiente. El hábito debe cambiar."
+    }
+  },
+  {
+    "id": 109,
+    "mode": "reality",
+    "author": "Yunus Emre",
+    "text": {
+      "tr": "Bu dünyadan gider olduk, kalanlara selam olsun.",
+      "en": "We have departed from this world; greetings to those who remain.",
+      "de": "Wir sind aus dieser Welt gegangen; Grüße an die, die bleiben.",
+      "fr": "Nous avons quitté ce monde; que les salutations soient avec ceux qui restent.",
+      "ar": "غادرنا هذا العالم؛ تحياتي لمن بقي.",
+      "ru": "Мы ушли из этого мира; приветствие тем, кто остался.",
+      "es": "Hemos partido de este mundo; saludos a quienes quedan."
+    },
+    "modernComment": {
+      "tr": "Bir gün gerçekten gideceksin. Bugün ne bıraktın?",
+      "en": "One day you will truly leave. What did you leave behind today?",
+      "de": "Eines Tages wirst du wirklich gehen. Was hast du heute hinterlassen?",
+      "fr": "Un jour tu partiras vraiment. Qu'as-tu laissé derrière toi aujourd'hui?",
+      "ar": "يوماً ما ستغادر حقاً. ماذا تركت اليوم؟",
+      "ru": "Однажды ты уйдёшь по-настоящему. Что ты оставил сегодня?",
+      "es": "Un día te irás de verdad. ¿Qué dejaste hoy?"
+    }
+  },
+  {
+    "id": 110,
+    "mode": "reality",
+    "author": "Herakleitos",
+    "text": {
+      "tr": "Karakter, kaderin ta kendisidir.",
+      "en": "Character is destiny.",
+      "de": "Charakter ist Schicksal.",
+      "fr": "Le caractère, c'est le destin.",
+      "ar": "الطابع هو المصير.",
+      "ru": "Характер — это судьба.",
+      "es": "El carácter es el destino."
+    },
+    "modernComment": {
+      "tr": "Kim olduğun, ne paylaştığından değil, sessizliğinde ortaya çıkar.",
+      "en": "Who you are is revealed not by what you share, but in your silence.",
+      "de": "Wer du bist, wird nicht dadurch offenbart, was du teilst, sondern in deiner Stille.",
+      "fr": "Qui tu es est révélé non par ce que tu partages, mais dans ton silence.",
+      "ar": "من أنت لا يُكشف بما تشاركه، بل في صمتك.",
+      "ru": "То, кто ты есть, раскрывается не в том, чем ты делишься, а в твоём молчании.",
+      "es": "Quién eres se revela no por lo que compartes, sino en tu silencio."
+    }
+  },
+  {
+    "id": 111,
+    "mode": "reality",
+    "author": "Kur'an-ı Kerim",
+    "text": {
+      "tr": "Her nefis ölümü tadacaktır. Kıyamet günü ecirleriniz size eksiksiz ödenecektir.",
+      "en": "Every soul shall taste death. And you will be paid your wages on the Day of Resurrection in full.",
+      "de": "Jede Seele wird den Tod kosten. Und eure Belohnungen werden euch am Tag der Auferstehung vollständig ausgezahlt.",
+      "fr": "Toute âme goûtera la mort. Et vous serez pleinement payés de vos rétributions au Jour de la Résurrection.",
+      "ar": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ.",
+      "ru": "Каждая душа вкусит смерть. И вы получите вашу награду сполна в День воскресения.",
+      "es": "Toda alma probará la muerte. Y se os pagarán vuestras recompensas plenamente el Día de la Resurrección."
+    },
+    "modernComment": {
+      "tr": "Bugün yaptıklarının hesabını vereceksin. Hesap günü bir gün gelecek.",
+      "en": "You will be held accountable for what you do today. The Day of Reckoning will come.",
+      "de": "Du wirst für das, was du heute tust, zur Rechenschaft gezogen. Der Tag der Abrechnung wird kommen.",
+      "fr": "Tu seras tenu responsable de ce que tu fais aujourd'hui. Le Jour du Jugement viendra.",
+      "ar": "ستُحاسب على ما تفعله اليوم. يوم الحساب سيأتي.",
+      "ru": "Ты будешь отвечать за то, что делаешь сегодня. День расчёта наступит.",
+      "es": "Serás responsable de lo que haces hoy. El Día del Juicio llegará."
+    }
+  },
+  {
+    "id": 112,
+    "mode": "reality",
+    "author": "Mevlana",
+    "text": {
+      "tr": "Dün geçti, dün hakkında konuşma. Bugün yeni şeyler söyle.",
+      "en": "Yesterday is gone. Do not speak of it. Say new things today.",
+      "de": "Gestern ist vorbei. Sprich nicht darüber. Sage heute neue Dinge.",
+      "fr": "Hier est passé. N'en parle pas. Dis de nouvelles choses aujourd'hui.",
+      "ar": "مضى الأمس، لا تتحدث عنه. قل أشياء جديدة اليوم.",
+      "ru": "Вчера прошло. Не говори о нём. Говори сегодня новые вещи.",
+      "es": "El ayer pasó. No hables de él. Di cosas nuevas hoy."
+    },
+    "modernComment": {
+      "tr": "Dünün ekranı bugünü götürmesin.",
+      "en": "Don't let yesterday's screen steal today.",
+      "de": "Lass nicht zu, dass der gestrige Bildschirm den heutigen Tag stiehlt.",
+      "fr": "Ne laisse pas l'écran d'hier voler aujourd'hui.",
+      "ar": "لا تدع شاشة الأمس تسرق اليوم.",
+      "ru": "Не позволяй вчерашнему экрану украсть сегодня.",
+      "es": "No dejes que la pantalla de ayer robe el hoy."
+    }
+  },
+  {
+    "id": 113,
+    "mode": "reality",
+    "author": "Aliya İzzetbegoviç",
+    "text": {
+      "tr": "İslam bana bütünü itibariyle, insanın bir melek olmaya çalışmaksızın —çünkü olamaz— ve kendisini hayvan seviyesine düşürmeksizin —çünkü bir hayvan olmamak zorundadır— kendi tabiatına bağlanması yönünde yapılmış bir talep gibi gelir.",
+      "en": "Islam, in its entirety, sometimes seems to me to be a request upon man to stick to his nature, without trying to be an angel because he cannot be one, nor to lower himself to the animal, because he must not be one.",
+      "de": "Der Islam erscheint mir in seiner Gesamtheit manchmal wie eine Aufforderung an den Menschen, seiner Natur treu zu bleiben — ohne zu versuchen, ein Engel zu sein, denn das kann er nicht, und ohne sich zum Tier herabzuwürdigen, denn das darf er nicht.",
+      "fr": "L'islam, dans son ensemble, me semble parfois être une exigence faite à l'homme de rester fidèle à sa nature — sans essayer d'être un ange, car il ne le peut, ni de s'abaisser au rang de l'animal, car il ne le doit pas.",
+      "ar": "يبدو لي الإسلام أحيانًا، في مجمله، مطلبًا من الإنسان أن يتمسك بطبيعته — دون أن يحاول أن يكون ملاكًا، لأنه لا يستطيع ذلك، ولا أن يحطّ من نفسه إلى مرتبة الحيوان، لأنه يجب ألا يكون كذلك.",
+      "ru": "Ислам в целом порой представляется мне требованием к человеку оставаться верным своей природе — не пытаясь стать ангелом, ибо он не может им быть, и не опускаясь до уровня животного, ибо он не должен им быть.",
+      "es": "El islam, en su conjunto, a veces me parece una exigencia al hombre de permanecer fiel a su naturaleza, sin intentar ser un ángel, porque no puede serlo, ni rebajarse al nivel del animal, porque no debe serlo."
+    },
+    "modernComment": {
+      "tr": "Telefonun her bildirimine anında tepki veren bir hayvan da olma, hiç ihtiyacın yokmuş gibi davranan bir melek de. Ortada kal — insan kal.",
+      "en": "Don't become the animal that reacts to every notification, or the angel who pretends to need nothing. Stay in between — stay human.",
+      "de": "Werde nicht das Tier, das auf jede Benachrichtigung reagiert, noch der Engel, der so tut, als bräuchte er nichts. Bleib dazwischen — bleib Mensch.",
+      "fr": "Ne deviens ni l'animal qui réagit à chaque notification, ni l'ange qui prétend n'avoir besoin de rien. Reste entre les deux — reste humain.",
+      "ar": "لا تكن الحيوان الذي يستجيب لكل إشعار، ولا الملاك الذي يتظاهر بأنه لا يحتاج إلى شيء. ابقَ في المنتصف — ابقَ إنسانًا.",
+      "ru": "Не становись животным, реагирующим на каждое уведомление, и не притворяйся ангелом, которому ничего не нужно. Оставайся посередине — оставайся человеком.",
+      "es": "No te conviertas en el animal que reacciona a cada notificación, ni en el ángel que finge no necesitar nada. Quédate en medio — sigue siendo humano."
+    }
+  },
+  {
+    "id": 114,
+    "mode": "reality",
+    "author": "Cemil Meriç",
+    "text": {
+      "tr": "Kitap bir limandı benim için. Kitaplarda yaşadım ve kitaplardaki insanları sokaktakilerden daha çok sevdim.",
+      "en": "Books were a harbor to me. I lived inside them, and loved their people more than those in the street.",
+      "de": "Bücher waren mir ein Hafen. In ihnen lebte ich und liebte ihre Menschen mehr als die auf der Straße.",
+      "fr": "Les livres étaient un port pour moi. J'ai vécu en eux, et j'ai aimé leurs gens plus que les passants de la rue.",
+      "ar": "كان الكتابُ مرفأً لي. عشتُ في الكتب، وأحببتُ أهلها أكثرَ من أهلِ الطريق.",
+      "ru": "Книга была мне гаванью. Я жил в книгах и любил их людей больше, чем тех, что на улице.",
+      "es": "El libro fue un puerto para mí. Viví en los libros y amé a sus gentes más que a los transeúntes de la calle."
+    },
+    "modernComment": {
+      "tr": "Ekran bir liman değil, bir akıntı. Seni bir yere götürmez, sürükler.",
+      "en": "A screen is no harbor — it's a current. It doesn't take you somewhere, it drags you.",
+      "de": "Ein Bildschirm ist kein Hafen, sondern eine Strömung. Er bringt dich nicht irgendwohin, er reißt dich mit.",
+      "fr": "Un écran n'est pas un port, c'est un courant. Il ne te mène nulle part, il t'emporte.",
+      "ar": "الشاشةُ ليست مرفأً، بل تيّار. لا تأخذك إلى مكان، بل تجرفك.",
+      "ru": "Экран — не гавань, а течение. Он не несёт тебя куда-то, он уносит.",
+      "es": "Una pantalla no es un puerto, es una corriente. No te lleva a ningún lugar, te arrastra."
+    }
+  },
+  {
+    "id": 115,
+    "mode": "reality",
+    "author": "Mevlana",
+    "text": {
+      "tr": "Hamdım, piştim, yandım.",
+      "en": "I was raw, I was cooked, I burned.",
+      "de": "Ich war roh, ich wurde gar, ich verbrannte.",
+      "fr": "J'étais cru, j'ai cuit, j'ai brûlé.",
+      "ar": "كنتُ نيئاً، فنضِجتُ، ثمَّ احترقت.",
+      "ru": "Я был сырым, я сварился, я сгорел.",
+      "es": "Estaba crudo, me cocí, ardí."
+    },
+    "modernComment": {
+      "tr": "Olgunlaşmak yaşamakla olur; ekranı izleyerek değil.",
+      "en": "You ripen by living — not by watching a screen.",
+      "de": "Du reifst durchs Leben — nicht durchs Starren auf einen Bildschirm.",
+      "fr": "On mûrit en vivant — pas en regardant un écran.",
+      "ar": "تنضجُ بالعيشِ — لا بالتحديقِ في شاشة.",
+      "ru": "Ты взрослеешь, живя, — а не глядя в экран.",
+      "es": "Maduras viviendo — no mirando una pantalla."
+    }
+  },
+  {
+    "id": 116,
+    "mode": "reality",
+    "author": "Hz. Muhammed",
+    "text": {
+      "tr": "İki nimet vardır ki insanların çoğu onlar hakkında aldanmıştır: Sağlık ve boş vakit.",
+      "en": "There are two blessings that many people are deceived about: health and free time.",
+      "de": "Es gibt zwei Segnungen, über die viele Menschen getäuscht werden: Gesundheit und freie Zeit.",
+      "fr": "Il y a deux bienfaits dont beaucoup de gens sont trompés: la santé et le temps libre.",
+      "ar": "نعمتان مغبون فيهما كثير من الناس: الصحة والفراغ.",
+      "ru": "Два блага, в которых обманывается большинство людей: здоровье и свободное время.",
+      "es": "Hay dos bendiciones sobre las que mucha gente está engañada: la salud y el tiempo libre."
+    },
+    "modernComment": {
+      "tr": "Şu an ikisi de var. Ne yapıyorsun?",
+      "en": "Right now you have both. What are you doing?",
+      "de": "Gerade hast du beides. Was tust du?",
+      "fr": "En ce moment tu as les deux. Qu'est-ce que tu fais?",
+      "ar": "الآن لديك كلاهما. ماذا تفعل؟",
+      "ru": "Прямо сейчас у тебя есть оба. Что ты делаешь?",
+      "es": "Ahora mismo tienes ambas. ¿Qué estás haciendo?"
+    }
+  },
+  {
+    "id": 117,
+    "mode": "reality",
+    "author": "Marcus Aurelius",
+    "text": {
+      "tr": "İki kural var: İlk kural — başla. İkinci kural — bitir.",
+      "en": "There are two rules: First — start. Second — finish.",
+      "de": "Es gibt zwei Regeln: Erste — fang an. Zweite — beende es.",
+      "fr": "Il y a deux règles: Première — commence. Deuxième — termine.",
+      "ar": "هناك قاعدتان: الأولى — ابدأ. الثانية — أنهِ.",
+      "ru": "Есть два правила: первое — начни. Второе — закончи.",
+      "es": "Hay dos reglas: Primera — empieza. Segunda — termina."
+    },
+    "modernComment": {
+      "tr": "Bugün başlamayı planladığın şey, yarın da plan olarak kalır.",
+      "en": "What you plan to start today remains a plan tomorrow too.",
+      "de": "Was du heute zu beginnen planst, bleibt morgen auch ein Plan.",
+      "fr": "Ce que tu prévois de commencer aujourd'hui reste aussi un plan demain.",
+      "ar": "ما تخطط لبدئه اليوم سيبقى خطة غداً أيضاً.",
+      "ru": "То, что ты планируешь начать сегодня, завтра тоже останется планом.",
+      "es": "Lo que planeas empezar hoy, mañana también seguirá siendo un plan."
+    }
+  },
+  {
+    "id": 118,
+    "mode": "reality",
+    "author": "Irvin Yalom",
+    "text": {
+      "tr": "Dalgalanma, her birimizin — çoğu zaman bilinçli bir niyetimiz ya da haberimiz olmadan — yıllarca, hatta nesiller boyu başkalarını etkileyebilecek iç içe halkalar yarattığı gerçeğine işaret eder.",
+      "en": "Rippling refers to the fact that each of us creates — often without our conscious intent or knowledge — concentric circles of influence that may affect others for years, even for generations.",
+      "de": "Rippling bezeichnet die Tatsache, dass jeder von uns — oft ohne bewusste Absicht oder Wissen — konzentrische Wirkungskreise schafft, die andere über Jahre, sogar über Generationen hinweg beeinflussen können.",
+      "fr": "L'ondoiement désigne le fait que chacun de nous crée — souvent sans intention ni conscience — des cercles concentriques d'influence qui peuvent affecter autrui pendant des années, voire des générations.",
+      "ar": "التموّج يشير إلى أن كلاً منّا يخلق — غالباً دون قصد أو وعي — دوائر متحدة المركز من التأثير قد تمسّ الآخرين لسنوات، بل لأجيال.",
+      "ru": "Волнение означает, что каждый из нас — часто неосознанно — создаёт концентрические круги влияния, которые могут воздействовать на других годами, а то и поколениями.",
+      "es": "El efecto de ondas se refiere al hecho de que cada uno de nosotros crea — a menudo sin intención consciente ni conocimiento — círculos concéntricos de influencia que pueden afectar a otros durante años, incluso generaciones."
+    },
+    "modernComment": {
+      "tr": "Bugün attığın bir yorum, hiç tanımadığın birinin yıllar sonra hatırlayacağı bir iz bırakabilir. Peki hangi izi bırakmak istiyorsun?",
+      "en": "A comment you post today might leave a mark someone you've never met still remembers years from now. So which mark do you want to leave?",
+      "de": "Ein Kommentar, den du heute postest, könnte bei jemandem, den du nie getroffen hast, noch Jahre später eine Spur hinterlassen. Welche Spur willst du also hinterlassen?",
+      "fr": "Un commentaire que tu postes aujourd'hui peut laisser une trace dont quelqu'un que tu n'as jamais rencontré se souviendra des années plus tard. Alors, quelle trace veux-tu laisser?",
+      "ar": "التعليق الذي تنشره اليوم قد يترك أثراً يتذكره شخص لم تلتقِ به قط بعد سنوات. فأي أثر تريد أن تتركه؟",
+      "ru": "Комментарий, который ты оставишь сегодня, может оставить след, который вспомнит спустя годы человек, которого ты никогда не встречал. Так какой след ты хочешь оставить?",
+      "es": "Un comentario que publiques hoy podría dejar una huella que alguien que nunca conociste aún recuerde años después. Entonces, ¿qué huella quieres dejar?"
+    }
+  },
+  {
+    "id": 119,
+    "mode": "reality",
+    "author": "Yahya Kemal Beyatlı",
+    "text": {
+      "tr": "Artık demir almak günü gelmişse zamandan, meçhûle giden bir gemi kalkar bu limandan.",
+      "en": "If the day has come at last to weigh anchor from time, a ship departs this harbour for the unknown clime.",
+      "de": "Ist der Tag gekommen, endlich Anker zu lichten von der Zeit, verlässt ein Schiff diesen Hafen ins Unbekannte.",
+      "fr": "Si le jour est enfin venu de lever l'ancre du temps, un navire quitte ce port vers l'inconnu.",
+      "ar": "إن حان أخيراً يوم رفع المرساة عن الزمن، تُبحر سفينةٌ من هذا المرفأ نحو المجهول.",
+      "ru": "Если настал наконец день сняться с якоря времени, корабль отплывает из этой гавани в неведомый край.",
+      "es": "Si ha llegado por fin el día de levar ancla del tiempo, un barco zarpa de este puerto hacia lo desconocido."
+    },
+    "modernComment": {
+      "tr": "O gemi hiç kimseyi beklemez. Şu 60 saniyeni, geri gelmeyecek zamana karışmadan önce gerçekten yaşa.",
+      "en": "That ship waits for no one. Live these 60 seconds before they dissolve into time you'll never get back.",
+      "de": "Dieses Schiff wartet auf niemanden. Lebe diese 60 Sekunden, bevor sie sich in Zeit auflösen, die du nie zurückbekommst.",
+      "fr": "Ce navire n'attend personne. Vis ces 60 secondes avant qu'elles ne se dissolvent dans un temps que tu ne récupéreras jamais.",
+      "ar": "تلك السفينة لا تنتظر أحداً. عِشْ هذه الثواني الستين قبل أن تذوب في زمن لن تستعيده أبداً.",
+      "ru": "Тот корабль никого не ждёт. Проживи эти 60 секунд, пока они не растворились во времени, которое не вернуть.",
+      "es": "Ese barco no espera a nadie. Vive estos 60 segundos antes de que se disuelvan en un tiempo que nunca recuperarás."
+    }
+  },
+  {
+    "id": 120,
+    "mode": "reality",
+    "author": "İbn Kayyim el-Cevziyye",
+    "text": {
+      "tr": "Dünya seni meşgul ediyorsa, ahiret seni kaçırıyordur.",
+      "en": "If this world keeps you busy, the hereafter is slipping away from you.",
+      "de": "Wenn diese Welt dich beschäftigt, entgeht dir das Jenseits.",
+      "fr": "Si ce monde t'occupe, l'au-delà t'échappe.",
+      "ar": "إذا شغلتك الدنيا، فقد فاتك الآخرة.",
+      "ru": "Если этот мир занимает тебя, значит, ты теряешь загробную жизнь.",
+      "es": "Si este mundo te mantiene ocupado, el más allá se te escapa."
+    },
+    "modernComment": {
+      "tr": "Bugün kaç kere ahiretini düşündün?",
+      "en": "How many times did you think about your hereafter today?",
+      "de": "Wie oft hast du heute an dein Jenseits gedacht?",
+      "fr": "Combien de fois as-tu pensé à ton au-delà aujourd'hui?",
+      "ar": "كم مرة فكرت في آخرتك اليوم؟",
+      "ru": "Сколько раз ты думал о своей будущей жизни сегодня?",
+      "es": "¿Cuántas veces pensaste en tu más allá hoy?"
+    }
+  }
+]
